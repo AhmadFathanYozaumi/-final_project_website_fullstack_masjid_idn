@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <pattern id="noor-arabesque" width="160" height="160" patternUnits="userSpaceOnUse">
+      <!-- Subtle diamond lattice grid -->
+      <path d="M80 0 L160 80 L80 160 L0 80 Z" stroke="#1e3a8a" stroke-opacity="0.065" stroke-width="1"/>
+      <path d="M0 0 L160 160 M160 0 L0 160" stroke="#4059aa" stroke-opacity="0.035" stroke-width="0.75"/>
+      <!-- Center 8-point Islamic star (Rub el Hizb) -->
+      <rect x="54" y="54" width="52" height="52" stroke="#1e3a8a" stroke-opacity="0.08" stroke-width="1.1"/>
+      <rect x="54" y="54" width="52" height="52" transform="rotate(45 80 80)" stroke="#d97706" stroke-opacity="0.09" stroke-width="1.1"/>
+      <!-- Inner rosette octagon -->
+      <circle cx="80" cy="80" r="14" stroke="#0284c7" stroke-opacity="0.07" stroke-width="0.9"/>
+      <circle cx="80" cy="80" r="4" fill="#d97706" fill-opacity="0.11"/>
+      <!-- Corner quarter stars for seamless tiling -->
+      <rect x="-26" y="-26" width="52" height="52" transform="rotate(45 0 0)" stroke="#1e3a8a" stroke-opacity="0.075" stroke-width="1"/>
+      <rect x="134" y="-26" width="52" height="52" transform="rotate(45 160 0)" stroke="#1e3a8a" stroke-opacity="0.075" stroke-width="1"/>
+      <rect x="-26" y="134" width="52" height="52" transform="rotate(45 0 160)" stroke="#1e3a8a" stroke-opacity="0.075" stroke-width="1"/>
+      <rect x="134" y="134" width="52" height="52" transform="rotate(45 160 160)" stroke="#1e3a8a" stroke-opacity="0.075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="4" fill="#1e3a8a" fill-opacity="0.08"/>
+      <circle cx="160" cy="0" r="4" fill="#1e3a8a" fill-opacity="0.08"/>
+      <circle cx="0" cy="160" r="4" fill="#1e3a8a" fill-opacity="0.08"/>
+      <circle cx="160" cy="160" r="4" fill="#1e3a8a" fill-opacity="0.08"/>
+      <!-- Midpoint connector dots -->
+      <circle cx="80" cy="0" r="2.5" fill="#d97706" fill-opacity="0.1"/>
+      <circle cx="80" cy="160" r="2.5" fill="#d97706" fill-opacity="0.1"/>
+      <circle cx="0" cy="80" r="2.5" fill="#d97706" fill-opacity="0.1"/>
+      <circle cx="160" cy="80" r="2.5" fill="#d97706" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="160" height="160" fill="url(#noor-arabesque)"/>
+</svg>

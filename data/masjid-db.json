@@ -1,0 +1,609 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "name": "Ust. Ahmad Fauzan",
+      "email": "admin@masjid-idn.sch.id",
+      "whatsapp": "0812-8800-1122",
+      "category": "Pengurus DKM & Asatidz IDN",
+      "role": "admin",
+      "passwordHash": "c4bee632a541b3930adca0f57ce67519:46feed53559a7d11fe45bf98b0e1e2ed56a92c3dcdac6fe7589ef724f6b405ff5b4a5a2a5a94717592e986f0e2bf83fe4100418f5738e6a8ab7563a292127652",
+      "createdAt": "2026-11-15T07:10:18.894Z"
+    },
+    {
+      "id": "usr-user-1",
+      "name": "Azzam Al-Fatih",
+      "email": "azzam@idn.sch.id",
+      "whatsapp": "0813-4567-8901",
+      "category": "Santri IDN Boarding School",
+      "role": "user",
+      "passwordHash": "d45ca1b44790953423e09e0878f17fb5:02e30faf2fea0472adf65caf1ad7745f626699fc55ba8c906393b31012e60947f71e53d1b96da1bb17445e0da421ef25d85000a20d6d15aa68fe3fe419689c3c",
+      "createdAt": "2026-11-19T07:10:18.932Z"
+    },
+    {
+      "id": "usr-user-2",
+      "name": "Muhammad Rayhan",
+      "email": "rayhan@idn.sch.id",
+      "whatsapp": "0857-2233-4455",
+      "category": "Jamaah Kajian & Majelis",
+      "role": "user",
+      "passwordHash": "511e0e1c451d8f62ced0ec8ad053bff7:c7752adec0e8fde70ec94bb1269dafe6d1ad7b54173ef36b7985106054e721b52e75a2d427e2267880a0a32d6c6d4cd74af8719e94673d69627c27203ba57a34",
+      "createdAt": "2026-11-21T07:10:18.966Z"
+    }
+  ],
+  "agendas": [
+    {
+      "id": "agd-1",
+      "title": "Tazkiyatun Nafs: Menemukan Ketenangan di Era Distraksi Digital",
+      "description": "Kajian penyucian jiwa berbasis Kitab Al-Hikam dan relevansinya bagi rutinitas ibadah santri dan jamaah di era modern.",
+      "date": "2026-11-29",
+      "dayName": "Ahad",
+      "timeRange": "18:30 - 20:00 WIB",
+      "speaker": "Ust. Hilman Fauzi, M.E.Sy",
+      "location": "Ruang Sholat Utama",
+      "category": "Kajian",
+      "audience": "Terbuka Umum",
+      "imageUrl": "/images/agenda-kajian.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T00:10:18.966Z"
+    },
+    {
+      "id": "agd-2",
+      "title": "Build Ethical AI: Pemanfaatan Model Bahasa untuk Studi Fikih",
+      "description": "Praktik pemrograman dan kecerdasan buatan bersama santri IDN untuk mempermudah penelusuran literatur turots secara amanah.",
+      "date": "2026-11-29",
+      "dayName": "Ahad",
+      "timeRange": "16:00 - 17:30 WIB",
+      "speaker": "Tim Santri IDN Tech",
+      "location": "Lab Komputer IDN Lt. 2",
+      "category": "Lab IDN Tech",
+      "audience": "Santri & Pelajar",
+      "imageUrl": "/images/idn-coding-lab.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T01:10:18.966Z"
+    },
+    {
+      "id": "agd-3",
+      "title": "Halaqah Maktabah & Murojaah Tahfidz 30 Juz",
+      "description": "Bimbingan setoran hafalan Al-Qur'an dan talaqqi sanad bersama asatidz musyrif Masjid Al-Furqon.",
+      "date": "2026-11-29",
+      "dayName": "Ahad",
+      "timeRange": "08:30 - 10:30 WIB",
+      "speaker": "Ust. M. Ridwan Al-Hafidz",
+      "location": "Maktabah & Mihrab",
+      "category": "Tahfidz",
+      "audience": "Santri & Jamaah",
+      "imageUrl": "/images/idn-maktabah.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T02:10:18.966Z"
+    },
+    {
+      "id": "agd-4",
+      "title": "Halaqah Subuh: Mutqin 30 Juz & Tadabbur Surat Al-Kahfi",
+      "description": "Talaqqi dan penguatan makharijul huruf untuk jamaah umum dan santri berasrama.",
+      "date": "2026-11-30",
+      "dayName": "Senin",
+      "timeRange": "05:30 - 06:45 WIB",
+      "speaker": "Syaikh Abdul Karim Al-Yamani",
+      "location": "Mihrab Utama",
+      "category": "Tahfidz",
+      "audience": "Shaf Terbuka",
+      "imageUrl": "/images/idn-mentoring.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T03:10:18.966Z"
+    },
+    {
+      "id": "agd-5",
+      "title": "Fikih Muamalah Kontemporer: Akad Kerja Digital & Remote",
+      "description": "Diskusi syariah mengenai keabsahan transaksi digital, freelancing internasional, dan etika bisnis teknologi.",
+      "date": "2026-12-01",
+      "dayName": "Selasa",
+      "timeRange": "19:30 - 20:45 WIB",
+      "speaker": "Ust. Erwandi Tarmizi, Ph.D",
+      "location": "Ruang Sholat Utama",
+      "category": "Kajian",
+      "audience": "Terbuka Umum",
+      "imageUrl": "/images/agenda-kajian.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T04:10:18.966Z"
+    },
+    {
+      "id": "agd-6",
+      "title": "Workshop IoT Masjid: Otomasi Sensor Energi & Air Wudhu",
+      "description": "Riset kolaboratif santri RPL & TKJ IDN untuk efisiensi konsumsi air wudhu dan pemantauan panel surya masjid.",
+      "date": "2026-12-02",
+      "dayName": "Rabu",
+      "timeRange": "15:45 - 17:15 WIB",
+      "speaker": "Ahmad Syarif, S.Kom",
+      "location": "Laboratorium Coding IDN",
+      "category": "Lab IDN Tech",
+      "audience": "Terbatas 25 Peserta",
+      "imageUrl": "/images/idn-coding-lab.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T05:10:18.966Z"
+    },
+    {
+      "id": "agd-7",
+      "title": "Menemani Generasi Alpha: Kurikulum Adab & Literasi Digital",
+      "description": "Panduan praktis ketahanan keluarga dan adab bermedia sosial bagi orang tua dan wali santri IDN.",
+      "date": "2026-12-03",
+      "dayName": "Kamis",
+      "timeRange": "09:00 - 11:30 WIB",
+      "speaker": "dr. Aisyah Dahlan & Tim",
+      "location": "Aula Sakinah Lt. 1",
+      "category": "Keluarga",
+      "audience": "Wali Santri & Umum",
+      "imageUrl": "/images/idn-mentoring.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T06:10:18.966Z"
+    },
+    {
+      "id": "agd-8",
+      "title": "Jumat Berkah: Berbagi Makan Siang & Sembako Dhuafa",
+      "description": "Penyaluran infaq Jumat jamaah berupa 450 paket makan siang bergizi dan sembako bagi warga sekitar kompleks masjid.",
+      "date": "2026-12-04",
+      "dayName": "Jumat",
+      "timeRange": "12:45 - 13:45 WIB",
+      "speaker": "Relawan Dapur Berkah IDN",
+      "location": "Pelataran Masjid Al-Furqon",
+      "category": "Sosial",
+      "audience": "Terbuka Umum",
+      "imageUrl": "/images/hero-mosque.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T07:10:18.966Z"
+    },
+    {
+      "id": "agd-9",
+      "title": "Kajian Parenting & Demo Day Karya Santri IDN",
+      "description": "Presentasi aplikasi dakwah dan edukasi karya santri sekaligus silaturahmi wali santri dan pengurus masjid.",
+      "date": "2026-12-05",
+      "dayName": "Sabtu",
+      "timeRange": "09:00 - 12:00 WIB",
+      "speaker": "Tim Asatidz & Santri RPL IDN",
+      "location": "Auditorium & Masjid Utama",
+      "category": "Lab IDN Tech",
+      "audience": "Wali Santri & Umum",
+      "imageUrl": "/images/idn-maktabah.jpg",
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-29T08:10:18.966Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art-83ae9219",
+      "title": "fhbajiwdbabwda",
+      "summary": "iabwdiuabwduiabd",
+      "content": "aiubwduiabduiabdi",
+      "type": "laporan",
+      "categoryTag": "Fasilitas Ibadah",
+      "locationDetail": "aiubweduaibwdua",
+      "imageUrl": "/images/hero-mosque.jpg",
+      "authorId": "usr-user-1",
+      "authorName": "Azzam Al-Fatih",
+      "status": "terselesaikan",
+      "createdAt": "2026-11-30T00:55:00.889Z",
+      "updatedAt": "2026-11-30T00:57:13.694Z",
+      "comments": [
+        {
+          "id": "cmt-8f6d2f43",
+          "authorName": "Azzam Al-Fatih",
+          "authorRole": "user",
+          "content": "aedbakjbdada",
+          "createdAt": "2026-11-30T00:55:10.531Z"
+        }
+      ],
+      "adminNote": "masih on pregs"
+    },
+    {
+      "id": "art-6f6b6b12",
+      "title": "dawdawdawdiahdwad",
+      "summary": "aowdhaiodwhaiod",
+      "content": "ouahdoiahdioahdioahdahoid",
+      "type": "news",
+      "categoryTag": "Berita Masjidawdiohadkohad",
+      "imageUrl": "/images/news-ecomasjid.jpg",
+      "authorId": "usr-user-1",
+      "authorName": "Azzam Al-Fatih",
+      "createdAt": "2026-11-30T00:54:49.590Z",
+      "updatedAt": "2026-11-30T00:54:49.590Z",
+      "comments": []
+    },
+    {
+      "id": "art-38ad8b8b",
+      "title": "awdawda",
+      "summary": "wdawwdaa",
+      "content": "wdawadada",
+      "type": "laporan",
+      "categoryTag": "Fasilitas Ibadah",
+      "locationDetail": "dadawda",
+      "imageUrl": "/images/hero-mosque.jpg",
+      "authorId": "usr-user-1",
+      "authorName": "Azzam Al-Fatih",
+      "status": "terselesaikan",
+      "createdAt": "2026-11-29T07:27:30.202Z",
+      "updatedAt": "2026-11-29T07:27:42.949Z",
+      "comments": []
+    },
+    {
+      "id": "art-1",
+      "title": "Pencapaian 70% Energi Mandiri Panel Surya & Daur Ulang Air Wudhu",
+      "summary": "Inisiatif lingkungan ramah iklim Masjid Al-Furqon dan kebun hidroponik produktif yang dirawat harian oleh santri IDN.",
+      "content": "Alhamdulillah, program Eco-Masjid di Masjid Al-Furqon & IDN Boarding School telah mencapai 70% kemandirian energi listrik pada jam operasional siang melalui instalasi 24 panel surya di kanopi halaman timur.\n\nSelain efisiensi energi, air bekas wudhu jamaah kini dialirkan melalui sistem filtrasi alami bertingkat menuju kolam penyiraman taman masjid dan kebun hidroponik santri. Seluruh data pemakaian listrik dan debit air dicatat secara berkala oleh tim santri IDN Tech agar masjid semakin hemat dan berkelanjutan.",
+      "type": "news",
+      "categoryTag": "Eco-Masjid",
+      "imageUrl": "/images/news-ecomasjid.jpg",
+      "authorId": "usr-user-1",
+      "authorName": "Azzam Al-Fatih",
+      "createdAt": "2026-11-27T07:10:18.966Z",
+      "updatedAt": "2026-11-27T07:10:18.966Z",
+      "comments": [
+        {
+          "id": "cmt-1",
+          "authorName": "Ust. Ahmad Fauzan",
+          "authorRole": "admin",
+          "content": "MasyaAllah, terima kasih kepada tim santri RPL & DKM yang terus mengawal efisiensi energi masjid kita.",
+          "createdAt": "2026-11-27T19:10:18.966Z"
+        },
+        {
+          "id": "cmt-2",
+          "authorName": "Muhammad Rayhan",
+          "authorRole": "user",
+          "content": "Semoga sistem filtrasi air wudhunya bisa didokumentasikan jadi modul belajar untuk masjid sekitar juga!",
+          "createdAt": "2026-11-28T11:10:18.966Z"
+        }
+      ]
+    },
+    {
+      "id": "art-2",
+      "title": "AC Ruang Sholat Utama Sayap Kanan Kurang Dingin Saat Dzuhur",
+      "summary": "Laporan kondisi pendingin ruangan di area shaf belakang kanan yang mengeluarkan udara hangat ketika jamaah penuh.",
+      "content": "Assalamu'alaikum warahmatullahi wabarakatuh, izin melaporkan kepada pengurus DKM Masjid Al-Furqon. Sejak dua hari terakhir pada waktu Dzuhur dan Ashar, unit AC standing nomor 3 di sayap kanan ruang sholat utama terasa kurang dingin dan terdengar bunyi getaran halus pada bagian kipas.\n\nMohon sekiranya dapat dijadwalkan pengecekan atau pembersihan filter agar kekhusyukan jamaah saat sholat berjamaah tetap terjaga, terutama menjelang sholat Jumat.",
+      "type": "laporan",
+      "categoryTag": "Fasilitas Ibadah",
+      "locationDetail": "Ruang Sholat Utama — Sayap Kanan Shaf 4",
+      "imageUrl": "/images/hero-mosque.jpg",
+      "authorId": "usr-user-1",
+      "authorName": "Azzam Al-Fatih",
+      "status": "belum_terselesaikan",
+      "createdAt": "2026-11-28T07:10:18.966Z",
+      "updatedAt": "2026-11-28T07:10:18.966Z",
+      "comments": [
+        {
+          "id": "cmt-3",
+          "authorName": "Muhammad Rayhan",
+          "authorRole": "user",
+          "content": "Betul, kemarin saat kajian bakda Maghrib juga sempat terasa agak hangat di sudut kanan.",
+          "createdAt": "2026-11-28T19:10:18.966Z"
+        }
+      ]
+    },
+    {
+      "id": "art-3",
+      "title": "Penyaluran Zakat Produktif: 45 Usaha Jamaah & Santri Dhuafa",
+      "summary": "Laporan transparansi penyaluran dana zakat dan infaq terverifikasi untuk beasiswa tahfidz serta modal usaha mikro.",
+      "content": "Berkat amanah para muzakki dan wali santri IDN, unit ZISWAF Masjid Al-Furqon telah menyalurkan dana zakat produktif kepada 45 penerima manfaat di sekitar lingkungan pondok dan jamaah dhuafa.\n\nSetiap transaksi penyaluran dicatat secara transparan lengkap dengan target program di portal website masjid sehingga jamaah dapat memantau progres pengumpulan secara real-time melalui Dashboard User.",
+      "type": "news",
+      "categoryTag": "Laporan ZISWAF",
+      "imageUrl": "/images/idn-mentoring.jpg",
+      "authorId": "usr-user-2",
+      "authorName": "Muhammad Rayhan",
+      "createdAt": "2026-11-26T07:10:18.966Z",
+      "updatedAt": "2026-11-26T07:10:18.966Z",
+      "comments": [
+        {
+          "id": "cmt-4",
+          "authorName": "Azzam Al-Fatih",
+          "authorRole": "user",
+          "content": "Alhamdulillah sangat transparan dan memudahkan jamaah mengecek progres penyaluran.",
+          "createdAt": "2026-11-27T07:10:18.966Z"
+        }
+      ]
+    },
+    {
+      "id": "art-4",
+      "title": "Penambahan Rak Sandal & Penunjuk Arah Area Wudhu Santri",
+      "summary": "Usulan penambahan rak alas kaki tambahan dan papan penunjuk arah tempat wudhu putra di selasar utara.",
+      "content": "Ketika jamaah Jumat dan wali santri datang berkunjung di akhir pekan, rak sandal di pintu utama sering penuh sehingga alas kaki meluber ke lantai marmer.\n\nKami mengusulkan penambahan dua rak kayu bertingkat di sisi utara selasar serta pemasangan papan arah menuju area wudhu tambahan.",
+      "type": "laporan",
+      "categoryTag": "Kenyamanan Jamaah",
+      "locationDetail": "Selasar Utara & Pintu Masuk Utama",
+      "imageUrl": "/images/idn-maktabah.jpg",
+      "authorId": "usr-user-2",
+      "authorName": "Muhammad Rayhan",
+      "status": "terselesaikan",
+      "adminNote": "Alhamdulillah dua unit rak sandal jati baru dan papan penunjuk akrilik sudah terpasang pada Kamis pagi.",
+      "createdAt": "2026-11-24T07:10:18.966Z",
+      "updatedAt": "2026-11-27T07:10:18.966Z",
+      "comments": [
+        {
+          "id": "cmt-5",
+          "authorName": "Ust. Ahmad Fauzan",
+          "authorRole": "admin",
+          "content": "Jazakumullahu khairan atas masukannya. Rak tambahan sudah dipasang tim sarpras dan status ditandai terselesaikan.",
+          "createdAt": "2026-11-27T07:10:18.966Z"
+        }
+      ]
+    },
+    {
+      "id": "art-5",
+      "title": "Panduan Fikih Keuangan Digital: Akad & Transaksi Modern",
+      "summary": "Rangkuman kajian mingguan asatidz fikih untuk pegiat teknologi mengenai keabsahan rukun transaksi digital.",
+      "content": "Perkembangan layanan finansial syariah digital menuntut para developer muslim memahami kaidah dasar akad jual beli, ijarah, dan wakalah agar produk teknologi yang dibangun bebas dari unsur gharar dan riba.\n\nDalam kajian pekan lalu, dibahas studi kasus pembayaran QRIS ZISWAF, pencatatan dana amanah, serta integrasi transparansi akuntabilitas bagi lembaga masjid.",
+      "type": "news",
+      "categoryTag": "Literasi Syariah",
+      "imageUrl": "/images/idn-coding-lab.jpg",
+      "authorId": "usr-user-1",
+      "authorName": "Azzam Al-Fatih",
+      "createdAt": "2026-11-25T07:10:18.966Z",
+      "updatedAt": "2026-11-25T07:10:18.966Z",
+      "comments": []
+    },
+    {
+      "id": "art-6",
+      "title": "Lampu Taman Area Wudhu Timur Berkedip Saat Malam Hari",
+      "summary": "Lampu sorot jalur menuju tempat wudhu bagian timur mengalami kedipan (flicker) sejak hujan deras kemarin.",
+      "content": "Mohon bantuan tim teknis DKM untuk mengecek kabel atau driver lampu LED taman di koridor menuju tempat wudhu timur. Saat sholat Maghrib dan Isya, lampu berkedip cukup terang dan dikhawatirkan terjadi korsleting jika hujan kembali turun.",
+      "type": "laporan",
+      "categoryTag": "Kelistrikan & Keamanan",
+      "locationDetail": "Koridor Tempat Wudhu Timur",
+      "imageUrl": "/images/agenda-kajian.jpg",
+      "authorId": "usr-user-1",
+      "authorName": "Azzam Al-Fatih",
+      "status": "terselesaikan",
+      "createdAt": "2026-11-28T21:10:18.966Z",
+      "updatedAt": "2026-11-30T00:53:08.231Z",
+      "comments": [
+        {
+          "id": "cmt-76dbe973",
+          "authorName": "Ust. Ahmad Fauzan",
+          "authorRole": "admin",
+          "content": "jwjidabwbdkjabwjkabdjka",
+          "createdAt": "2026-11-30T00:53:08.231Z"
+        }
+      ],
+      "adminNote": "rwfdwfef"
+    }
+  ],
+  "zakatGoals": [
+    {
+      "id": "zak-goal-a9ae0321",
+      "title": "masjid ale",
+      "description": "ale mau bikin masjid",
+      "targetAmount": 20000000,
+      "collectedAmount": 0,
+      "isActive": true,
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-30T01:00:21.994Z"
+    },
+    {
+      "id": "zak-goal-1",
+      "title": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "description": "Dana zakat mal & infaq terarah untuk kebutuhan asrama, mushaf, dan pendidikan teknologi santri yatim/dhuafa berprestasi.",
+      "targetAmount": 50000000,
+      "collectedAmount": 136500000,
+      "isActive": true,
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-09T07:10:18.966Z"
+    },
+    {
+      "id": "zak-goal-2",
+      "title": "Program Sembako & Pangan Dhuafa Sekitar Masjid",
+      "description": "Distribusi paket bahan pangan pokok bulanan bagi keluarga prasejahtera di sekitar kompleks Masjid Al-Furqon.",
+      "targetAmount": 25000000,
+      "collectedAmount": 14250000,
+      "isActive": true,
+      "createdBy": "usr-admin-1",
+      "createdAt": "2026-11-17T07:10:18.966Z"
+    }
+  ],
+  "zakatTransactions": [
+    {
+      "id": "ztx-d7270d49",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "userId": "usr-user-1",
+      "donorName": "Azzam Al-Fatih",
+      "donorEmail": "azzam@idn.sch.id",
+      "amount": 100000000,
+      "method": "Transfer BSI ZISWAF",
+      "note": "beasiswa",
+      "recordedBy": "admin",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-30T00:59:53.287Z"
+    },
+    {
+      "id": "ztx-27b18226",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "userId": "usr-user-1",
+      "donorName": "Azzam Al-Fatih",
+      "donorEmail": "azzam@idn.sch.id",
+      "amount": 1000000,
+      "method": "QRIS Masjid Al-Furqon",
+      "note": "yang baik ya",
+      "recordedBy": "user",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-30T00:56:21.852Z"
+    },
+    {
+      "id": "ztx-ffb5068d",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "userId": "usr-user-1",
+      "donorName": "Azzam Al-Fatih",
+      "donorEmail": "azzam@idn.sch.id",
+      "amount": 1000000,
+      "method": "QRIS Masjid Al-Furqon",
+      "recordedBy": "user",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-29T07:27:16.289Z"
+    },
+    {
+      "id": "ztx-296149d1",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "userId": "usr-user-1",
+      "donorName": "Azzam Al-Fatih",
+      "donorEmail": "azzam@idn.sch.id",
+      "amount": 1000000,
+      "method": "QRIS Masjid Al-Furqon",
+      "recordedBy": "user",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-29T07:27:15.080Z"
+    },
+    {
+      "id": "ztx-86d07944",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "userId": "usr-user-1",
+      "donorName": "Azzam Al-Fatih",
+      "donorEmail": "azzam@idn.sch.id",
+      "amount": 1000000,
+      "method": "QRIS Masjid Al-Furqon",
+      "recordedBy": "user",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-29T07:27:12.779Z"
+    },
+    {
+      "id": "ztx-1",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "userId": "usr-user-1",
+      "donorName": "Azzam Al-Fatih",
+      "donorEmail": "azzam@idn.sch.id",
+      "amount": 1500000,
+      "method": "QRIS Masjid Al-Furqon",
+      "note": "Semoga berkah untuk adik-adik santri tahfidz.",
+      "recordedBy": "user",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-25T07:10:18.966Z"
+    },
+    {
+      "id": "ztx-2",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "donorName": "Bapak Hendra Wijaya",
+      "donorEmail": "hendra.wijaya@example.com",
+      "amount": 15000000,
+      "method": "Transfer BSI ZISWAF",
+      "note": "Zakat Mal Tahunan Keluarga",
+      "recordedBy": "admin",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-23T07:10:18.966Z"
+    },
+    {
+      "id": "ztx-3",
+      "goalId": "zak-goal-1",
+      "goalTitle": "Beasiswa Tahfidz & Santunan Santri Yatim IDN",
+      "donorName": "Ibu Siti Aminah",
+      "amount": 16000000,
+      "method": "Transfer Bank Syariah",
+      "note": "Titipan zakat perdagangan",
+      "recordedBy": "admin",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-20T07:10:18.966Z"
+    },
+    {
+      "id": "ztx-4",
+      "goalId": "zak-goal-2",
+      "goalTitle": "Program Sembako & Pangan Dhuafa Sekitar Masjid",
+      "userId": "usr-user-2",
+      "donorName": "Muhammad Rayhan",
+      "donorEmail": "rayhan@idn.sch.id",
+      "amount": 2250000,
+      "method": "QRIS Masjid Al-Furqon",
+      "note": "Untuk program pangan dhuafa pekan ini",
+      "recordedBy": "user",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-26T07:10:18.966Z"
+    },
+    {
+      "id": "ztx-5",
+      "goalId": "zak-goal-2",
+      "goalTitle": "Program Sembako & Pangan Dhuafa Sekitar Masjid",
+      "donorName": "Hamba Allah (Jamaah Jumat)",
+      "amount": 12000000,
+      "method": "Tunai Sekretariat DKM",
+      "note": "Infaq dan zakat fitrah/mal",
+      "recordedBy": "admin",
+      "status": "terverifikasi",
+      "createdAt": "2026-11-24T07:10:18.966Z"
+    }
+  ],
+  "prayerOverrides": {
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "updatedAt": "2026-11-29T07:35:58.404Z",
+      "updatedBy": "Ust. Ahmad Fauzan",
+      "slots": {
+        "Subuh": {
+          "adzan": "04:18",
+          "iqomah": "21:28",
+          "imam": "Ust. M. Ridwan Al-Hafidz",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Dzuhur": {
+          "adzan": "11:51",
+          "iqomah": "12:01",
+          "imam": "Ust. Ahmad Fauzan",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Ashar": {
+          "adzan": "15:16",
+          "iqomah": "15:26",
+          "imam": "Ust. Farhan Maulana",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Maghrib": {
+          "adzan": "18:02",
+          "iqomah": "18:09",
+          "imam": "Ust. Hilman Fauzi, M.E.Sy",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Isya": {
+          "adzan": "19:16",
+          "iqomah": "19:26",
+          "imam": "Ust. M. Ridwan Al-Hafidz",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        }
+      }
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "updatedAt": "2026-11-30T01:01:13.290Z",
+      "updatedBy": "Ust. Ahmad Fauzan",
+      "slots": {
+        "Subuh": {
+          "adzan": "04:06",
+          "iqomah": "04:16",
+          "imam": "Ust. M. Ridwan Al-Hafidz",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Dzuhur": {
+          "adzan": "11:45",
+          "iqomah": "11:55",
+          "imam": "Ust. Ahmad Fauzan",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Ashar": {
+          "adzan": "15:09",
+          "iqomah": "15:19",
+          "imam": "Ust. Farhan Maulana",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Maghrib": {
+          "adzan": "17:58",
+          "iqomah": "18:05",
+          "imam": "Ust. Hilman Fauzi, M.E.Sy",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        },
+        "Isya": {
+          "adzan": "19:13",
+          "iqomah": "19:23",
+          "imam": "Ust. M. Ridwan Al-Hafidz",
+          "lokasi": "Ruang Sholat Utama — Masjid Al-Furqon IDN"
+        }
+      }
+    }
+  }
+}

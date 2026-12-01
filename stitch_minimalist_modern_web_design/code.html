@@ -1,0 +1,429 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Noor Mosque &amp; IDN</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            arabic: ['Amiri', 'serif']
+          },
+          colors: {
+            primary: "#00236f",
+            "primary-container": "#1e3a8a",
+            secondary: "#006398",
+            "secondary-container": "#5bb8fe",
+            accent: "#d97706",
+            "accent-gold": "#f59e0b",
+            "surface-dim": "#f1f5f9",
+            "surface-subtle": "#f8fafc"
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      scroll-behavior: smooth;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans selection:bg-amber-400 selection:text-slate-950" style="background-color: rgb(246, 248, 253); background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA9P2WaiyFQDEti_k5oBYqcRLrxM8_azEVTq_ZkuB0-0iRY_fc82V8Iwr1Zgdhi6jJ6oJdqaw1bztwSJsxmezWumpvgWPI7E7C7cu-UfMNAGD8lzpGCx_WbVSLXJQopFTVxDhWxU6u7ssOMDerwIAy4IG2HKWFIiaaAUhrf7BIjSpzY2s2Bqlo6uF6aGiWMqGYiTgfKxEO_c11Ipx6QeESdjoMc6AttTHyJ2mDT42EGQxfVEy91VCFe&quot;); background-repeat: repeat; background-size: 380px auto; background-attachment: fixed;">
+<!-- ================= 1. HEADER & NAVBAR (PERSIS BRIEF) ================= -->
+<!-- Menu persis hanya: Brand Logo/Nama (Noor Mosque & IDN), Beranda, Waktu Sholat, Agenda, Berita & Laporan, Tombol Gabung -->
+<header class="fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300 bg-white/70 backdrop-blur-md border-b border-slate-200/60" id="main-header">
+<div class="max-w-7xl mx-auto px-6 sm:px-10 h-20 flex items-center justify-between gap-6"><a class="flex items-center gap-3 shrink-0 group" href="#"><div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-amber-400 flex items-center justify-center text-white shadow-md shadow-amber-500/20 transition-transform group-hover:scale-105"><span class="material-symbols-outlined text-[24px]">mosque</span></div><div class="flex flex-col"><span class="text-lg font-bold tracking-tight text-slate-900 flex items-center gap-1.5 leading-tight">Masjid Al-Furqon &amp; IDN</span><span class="text-[11px] text-amber-700 font-semibold tracking-wide">Pusat Ibadah &amp; Pendidikan</span></div></a><nav class="hidden md:flex items-center gap-2 lg:gap-3 text-[14px] font-medium text-slate-700"><a class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-50 text-amber-700 font-bold border border-amber-300/70 shadow-sm relative after:content-[''] after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-8 after:h-0.5 after:bg-amber-500 after:rounded-full transition-all" href="#"><span class="material-symbols-outlined text-[18px] text-amber-600">home</span><span>Beranda</span></a><button class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl hover:bg-slate-100/80 hover:text-slate-950 text-slate-600 transition-colors cursor-pointer focus:outline-none" onclick="openPrayerModal()"><span class="material-symbols-outlined text-[18px] text-slate-500">schedule</span><span>Waktu Sholat</span><span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span></button><a class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl hover:bg-slate-100/80 hover:text-slate-950 text-slate-600 transition-colors" href="#agenda"><span class="material-symbols-outlined text-[18px] text-slate-500">event</span><span>Agenda</span></a><a class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl hover:bg-slate-100/80 hover:text-slate-950 text-slate-600 transition-colors" href="#berita"><span class="material-symbols-outlined text-[18px] text-slate-500">newspaper</span><span>Berita &amp; Laporan</span></a></nav><div class="flex items-center gap-3 shrink-0"><button class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 hover:from-amber-400 hover:to-amber-500 text-slate-950 text-xs sm:text-sm font-bold shadow-md shadow-amber-500/20 transition-all transform hover:-translate-y-0.5 cursor-pointer" onclick="openJoinModal()"><span class="material-symbols-outlined text-[18px]">person_add</span><span>Gabung</span></button></div></div>
+</header>
+<!-- ================= 2. HERO SECTION & INTEGRATED SEAMLESS BACKGROUND ================= -->
+<!-- Background menyatu halus dari deep midnight/navy ke sapphire tone, mengalir natural ke konten bawah tanpa potongan tajam -->
+<div class="relative w-full bg-slate-50/60 backdrop-blur-xs overflow-hidden"><section class="relative min-h-[720px] lg:min-h-[820px] flex items-center justify-center pt-28 pb-20 overflow-hidden"><div class="absolute inset-0 z-0 hero-mask"><img alt="Arsitektur Noor Mosque Luminous" class="w-full h-full object-cover object-center scale-105 opacity-35 filter brightness-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCanhqMRqD1Nrd7FrGRsdDHUTpFR1dtr-UsEm_JCZgZ8L9TuqibHTmqDhVNj0MMrGMfQoQV76lUNCqSp8v6Ps33-lGGajsw1S36aXAc8pGp5d0n3dV-PaPT8_EXc3cj9RmIbVtm89uWAyVJAF9AuHF3yla4Mt_KhXin9EuL2VoVlDkSzIWNph-vdzSRl5tZ_TqzbDvvRnQQ-2Grr4xp1YS7QKJ6cCzLZoBP9HJci4k"><div class="absolute inset-0 bg-gradient-to-t from-slate-50/70 via-white/40 to-white/30"></div><div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(217,119,6,0.08),transparent_70%)]"></div></div><div class="relative z-10 max-w-4xl mx-auto px-6 sm:px-10 text-center flex flex-col items-center"><button class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/90 hover:bg-white shadow-sm border border-slate-200/80 text-slate-700 text-xs sm:text-sm font-medium mb-6 transition-all cursor-pointer backdrop-blur-sm" onclick="openPrayerModal()"><span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span><span>Sholat Berikutnya: <strong class="text-amber-700 font-bold">Ashar 15:18 WIB</strong> • DKI Jakarta</span><span class="material-symbols-outlined text-[16px] text-slate-400">arrow_forward</span></button><div class="font-arabic text-2xl sm:text-4xl text-amber-800 tracking-wider mb-4 font-normal">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><div class="mb-5 text-center"><h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.2] whitespace-nowrap">Selamat Datang di <span class="text-primary">Masjid Al-Furqon</span></h1><div class="mt-3 text-base sm:text-2xl font-bold tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-amber-500 to-amber-700">Masjid Islamic Development Network (IDN) Boarding School</div></div><p class="text-sm sm:text-base lg:text-lg text-slate-600 max-w-2xl leading-relaxed mb-8 font-normal">Harmonisasi ruang ibadah yang menentramkan jiwa dan IDN Boarding School pembina santri penghafal Al-Qur'an bersanad serta teknologi digital mutakhir untuk kemaslahatan umat.</p><div class="flex flex-wrap items-center justify-center gap-4"><button class="inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-sm shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-0.5 cursor-pointer" onclick="openPrayerModal()"><span class="material-symbols-outlined text-[20px]">schedule</span><span>Lihat Jadwal Sholat</span></button><button class="inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-200/90 font-semibold text-sm shadow-sm transition-all transform hover:-translate-y-0.5 cursor-pointer" onclick="openJoinModal()"><span class="material-symbols-outlined text-[20px] text-amber-600">group_add</span><span>Gabung Komunitas</span></button></div><div class="w-full max-w-3xl mt-12 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 text-center"><div class="p-4 rounded-2xl bg-white/80 border border-slate-200/70 shadow-sm backdrop-blur-md"><div class="text-xl sm:text-2xl font-bold text-amber-600">2.800+</div><div class="text-xs text-slate-500 mt-0.5 font-medium">Jamaah Rutin</div></div><div class="p-4 rounded-2xl bg-white/80 border border-slate-200/70 shadow-sm backdrop-blur-md"><div class="text-xl sm:text-2xl font-bold text-slate-900">320+</div><div class="text-xs text-slate-500 mt-0.5 font-medium">Santri IDN</div></div><div class="p-4 rounded-2xl bg-white/80 border border-slate-200/70 shadow-sm backdrop-blur-md"><div class="text-xl sm:text-2xl font-bold text-amber-600">100%</div><div class="text-xs text-slate-500 mt-0.5 font-medium">Laporan Transparan</div></div><div class="p-4 rounded-2xl bg-white/80 border border-slate-200/70 shadow-sm backdrop-blur-md"><div class="text-xl sm:text-2xl font-bold text-slate-900">24 Jam</div><div class="text-xs text-slate-500 mt-0.5 font-medium">Khidmat &amp; Ibadah</div></div></div></div></section><div class="h-16 bg-gradient-to-b from-transparent to-slate-50/80"></div></div>
+<!-- ================= UNIFIED MAIN CONTENT AREA (Harmonious Canvas) ================= -->
+<div class="w-full bg-slate-50/40 text-slate-800">
+<!-- ================= POINT 2: TENTANG MASJID & IDN ================= -->
+<section class="max-w-7xl mx-auto px-6 sm:px-10 py-16" id="tentang"><div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"><div class="lg:col-span-6 space-y-6"><div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-amber-800 text-xs font-bold uppercase tracking-wider shadow-xs"><span class="material-symbols-outlined text-[16px]">verified</span><span>Pusat Ibadah &amp; Riset Teknologi Santri</span></div><h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">Merawat Sanad Keilmuan, Menguasai Sains &amp; Rekayasa Teknologi</h2><p class="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">Noor Mosque &amp; IDN Boarding School memadukan kesucian ruang ibadah dengan dinamika pusat riset digital. Di sini, para santri dibimbing mengkhatamkan tahfidz Al-Qur'an 30 juz bersanad sekaligus mendalami software engineering, keamanan siber, dan penerapan kecerdasan buatan etis berlandaskan syariat Islam.</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2"><div class="p-5 rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 shadow-sm hover:border-amber-400 transition-all"><div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-3 shadow-xs"><span class="material-symbols-outlined text-[22px]">menu_book</span></div><h4 class="text-sm font-bold text-slate-900">Adab &amp; Tahfidz Mutqin</h4><p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Talaqqi Al-Qur'an, sanad mu'tabar, pemahaman kitab turots, serta pengamalan sunnah harian santri.</p><div class="mt-3 pt-3 border-t border-slate-100 flex items-center gap-2 text-[11px] font-semibold text-amber-700"><span class="material-symbols-outlined text-[14px]">check</span>30 Juz Bersanad</div></div><div class="p-5 rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 shadow-sm hover:border-amber-400 transition-all"><div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-3 shadow-xs"><span class="material-symbols-outlined text-[22px]">terminal</span></div><h4 class="text-sm font-bold text-slate-900">Lab Digital &amp; Coding</h4><p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Kurikulum software engineering modern, full-stack, cloud computing, serta kecerdasan buatan etis.</p><div class="mt-3 pt-3 border-t border-slate-100 flex items-center gap-2 text-[11px] font-semibold text-sky-700"><span class="material-symbols-outlined text-[14px]">check</span>Standar Industri Global</div></div></div><div class="flex flex-wrap items-center gap-3 pt-2"><div class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200/80 text-xs font-semibold text-slate-700 flex items-center gap-2 shadow-xs"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>Asrama Santri 24 Jam</div><div class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200/80 text-xs font-semibold text-slate-700 flex items-center gap-2 shadow-xs"><span class="w-2 h-2 rounded-full bg-amber-500"></span>Perpustakaan Digital Turots</div><div class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200/80 text-xs font-semibold text-slate-700 flex items-center gap-2 shadow-xs"><span class="w-2 h-2 rounded-full bg-sky-500"></span>Inkubator Riset AI Islami</div></div></div><div class="lg:col-span-6 grid grid-cols-2 gap-4"><div class="space-y-4"><div class="rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm h-56 relative group"><img alt="Ruang Sholat Utama Noor" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCanhqMRqD1Nrd7FrGRsdDHUTpFR1dtr-UsEm_JCZgZ8L9TuqibHTmqDhVNj0MMrGMfQoQV76lUNCqSp8v6Ps33-lGGajsw1S36aXAc8pGp5d0n3dV-PaPT8_EXc3cj9RmIbVtm89uWAyVJAF9AuHF3yla4Mt_KhXin9EuL2VoVlDkSzIWNph-vdzSRl5tZ_TqzbDvvRnQQ-2Grr4xp1YS7QKJ6cCzLZoBP9HJci4k"><div class="absolute bottom-2 left-2 px-2.5 py-1 rounded-md bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium">Ruang Sholat &amp; Mihrab</div></div><div class="rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm h-44 relative group"><img alt="Santri Maktabah" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbVzpigyYQs0F6fkSw71fmcrytvfi-rarBBUIFd3TbCOg40xiUMn89NYeG_wquuAlg33Q4q834Ke5P5yZ_ZLj_oRHbyM1domyQ9pyprQuOPiR4WI8BHKEbdlEMizsS5jVcUlm9ezpTxjrvuUDbepBFEpl0E-UgXF6YSskj9sey74qk3rk4-SrnfbH87KcLOldOTp2170ZDB99olutlWhDPX2IMLbfS4QP_rgDvPrI"><div class="absolute bottom-2 left-2 px-2.5 py-1 rounded-md bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium">Maktabah &amp; Halaqah</div></div></div><div class="space-y-4 pt-6"><div class="rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm h-44 relative group"><img alt="Lab Teknologi IDN" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8uEMH1Wk7mhhawT5TGIHXscdpe1GaUU_CVTbxbbcxFccsVmMS-RmK7RPGcJgI4S1PLDEBA1k60mNrthWiGXLLntUnzq7G3jZRI46xMq5E-EFLnpTF-WV7O9y5wwEN9x_8u8hZOJnOAMIMQtnkzIwp00I7Wgpv2zeqBmOZ5HeOqHvkpbVO9yz0Ehw6u0WzcngfoD3uihp1aVDK2Zk3G7vrLYwv7uWQZeCS-WMVLfA"><div class="absolute bottom-2 left-2 px-2.5 py-1 rounded-md bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium">Laboratorium Coding IDN</div></div><div class="rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm h-56 relative group"><img alt="Bimbingan Asatidz &amp; Santri" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7bmPVLT-7k6YYX1M5ScRK2ZpdnRwLJ8QOMwYVW-Pzvk_aO3tHUszG98L1_YBo2CE4BgaVnDKaK__e3I1hR_c9Ik_6XAtpNhWe-rKdYLop2X-00mTNgZPDrV0HUC9pX5MBngOcpmM-78ko3n4yNiCQsxhzX725CPqpvxPGYax_FWqnTG7i1GseRni11rUyunouYQCcHc3eFnM7N-NsPuyW3U1bMpLlTMbszB4hPQ0"><div class="absolute bottom-2 left-2 px-2.5 py-1 rounded-md bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium">Bimbingan Asatidz &amp; Santri</div></div></div></div></div></section>
+<!-- ================= POINT 3: DAILY AGENDA BISA PILIH TANGGAL DAN HARI ================= -->
+<section class="max-w-7xl mx-auto px-6 sm:px-10 py-16" id="agenda">
+<div class="bg-white border border-slate-200/80 rounded-3xl p-6 sm:p-10 shadow-sm">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-white/10"><div><span class="text-xs font-bold uppercase tracking-wider text-amber-600">Majelis Taklim &amp; Kegiatan</span><h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Agenda Harian Masjid</h2><p class="text-xs sm:text-sm text-slate-500 mt-1">Pilih hari untuk melihat jadwal kegiatan kajian, workshop sains santri, dan bimbingan jamaah.</p></div><div class="flex items-center gap-1.5 overflow-x-auto pb-1 max-w-full" id="agenda-day-tabs"><button class="day-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 text-slate-950 transition-all shrink-0 cursor-pointer shadow-xs" onclick="filterAgenda('Senin', this)">Senin</button><button class="day-tab px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-all shrink-0 cursor-pointer" onclick="filterAgenda('Selasa', this)">Selasa</button><button class="day-tab px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-all shrink-0 cursor-pointer" onclick="filterAgenda('Rabu', this)">Rabu</button><button class="day-tab px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-all shrink-0 cursor-pointer" onclick="filterAgenda('Kamis', this)">Kamis</button><button class="day-tab px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-all shrink-0 cursor-pointer" onclick="filterAgenda('Jumat', this)">Jumat</button><button class="day-tab px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-all shrink-0 cursor-pointer" onclick="filterAgenda('Sabtu', this)">Sabtu</button><button class="day-tab px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-all shrink-0 cursor-pointer" onclick="filterAgenda('Ahad', this)">Ahad</button></div></div>
+<!-- Agenda Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8" id="agenda-cards-container"><div class="group bg-white/95 backdrop-blur-sm border border-slate-200/90 rounded-2xl overflow-hidden hover:border-amber-400 hover:shadow-lg transition-all duration-300 flex flex-col justify-between"><div class="flex flex-col"><div class="relative h-48 w-full overflow-hidden"><img alt="Kajian Tazkiyatun Nafs Masjid Al-Furqon" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrBN6SZVfaVhjbf-3FJbdDGuoF1rJy59UK2jWmte8tX1Ez_-Vrz3BUNy1-Wi2xra0XqFmS04W0QwgpwT5sTBZOSVWR3wW8Sml-n_hlIEDIgb07SMWEwQzrKhEQTEEnHwOy5Ik3aXyD6rBsDP_EBqRr-P8MPr2mnRaHBEB5l9u_TB5JE9uA8uFwR3ppkZc2DTNKuiNcsZyW8AsQPkxTPbSMrI-iJCL-2xu2L6nny8R5sT"><div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div><div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 text-xs font-bold shadow-sm">Kajian Maghrib</div><div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white font-mono"><span class="flex items-center gap-1.5 bg-black/40 backdrop-blur-md px-2 py-0.5 rounded"><span class="material-symbols-outlined text-[14px] text-amber-400">schedule</span>18:30 - 20:00 WIB</span><span class="bg-emerald-500/90 text-white font-sans font-bold px-2 py-0.5 rounded text-[11px]">Terbuka Umum</span></div></div><div class="p-5 space-y-3"><h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors leading-snug">Tazkiyatun Nafs: Menemukan Ketenangan di Era Distraksi Digital</h3><p class="text-xs text-slate-600 leading-relaxed line-clamp-2">Penyucian jiwa berbasis Kitab Al-Hikam dan relevansinya bagi rutinitas harian umat di tengah derasnya arus informasi modern.</p><div class="pt-2 flex items-center gap-3 border-t border-slate-100"><div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-xs shadow-xs">HF</div><div class="flex-1 min-w-0"><div class="text-xs font-bold text-slate-900 truncate">Ust. Hilman Fauzi, M.E.Sy</div><div class="text-[11px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-amber-600">location_on</span>Ruang Sholat Utama</div></div></div></div></div><div class="px-5 pb-5 pt-3 flex items-center justify-between border-t border-slate-100 bg-slate-50/50"><span class="text-xs text-amber-700 font-semibold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">groups</span>142 Jamaah Hadir</span><button class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs shadow-sm transition-all transform hover:-translate-y-0.5 cursor-pointer flex items-center gap-1" onclick="openJoinModal()"><span>Daftar Hadir</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></button></div></div><div class="group bg-white/95 backdrop-blur-sm border border-slate-200/90 rounded-2xl overflow-hidden hover:border-amber-400 hover:shadow-lg transition-all duration-300 flex flex-col justify-between"><div class="flex flex-col"><div class="relative h-48 w-full overflow-hidden"><img alt="Build Ethical AI Workshop Santri IDN" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCIwfHxRnk29jzKK2Mo9gglQEqSMXcHerauu8RmofpOObenNqjTgJULeXZUrlf15_ukLaeBYPBxaGlo-c3vk7zXLV_t5jY-BgeBRLnX1HCoy5aQRP0ctvZX3T_XYcoeMoA4bjL-3f0rF_hL9ONklsLy5mdibcRj37Wx3fKBX5tt6FrAQYGyz2mF4xFfoygoVScfZ-ceMUjj_RiSXo89rbnfjQuK4qr4plnCm57IBUQS"><div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div><div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-sky-500 text-white text-xs font-bold shadow-sm">Lab IDN Tech</div><div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white font-mono"><span class="flex items-center gap-1.5 bg-black/40 backdrop-blur-md px-2 py-0.5 rounded"><span class="material-symbols-outlined text-[14px] text-sky-400">schedule</span>16:00 - 17:30 WIB</span><span class="bg-amber-500 text-slate-950 font-sans font-bold px-2 py-0.5 rounded text-[11px]">Hands-on Lab</span></div></div><div class="p-5 space-y-3"><h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors leading-snug">Build Ethical AI: Pemanfaatan Model Bahasa untuk Studi Fikih</h3><p class="text-xs text-slate-600 leading-relaxed line-clamp-2">Praktik machine learning bersama santri IDN untuk kemudahan akses rujukan fatwa turots dan pemetaan hukum Islam.</p><div class="pt-2 flex items-center gap-3 border-t border-slate-100"><div class="w-9 h-9 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center font-bold text-xs shadow-xs">IDN</div><div class="flex-1 min-w-0"><div class="text-xs font-bold text-slate-900 truncate">Tim Santri IDN Tech</div><div class="text-[11px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-sky-600">computer</span>Lab Komputer Lt. 2</div></div></div></div></div><div class="px-5 pb-5 pt-3 flex items-center justify-between border-t border-slate-100 bg-slate-50/50"><span class="text-xs text-sky-700 font-semibold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">event_seat</span>Sisa 8 Kursi</span><button class="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs shadow-sm transition-all transform hover:-translate-y-0.5 cursor-pointer flex items-center gap-1" onclick="openJoinModal()"><span>Daftar Hadir</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></button></div></div><div class="group bg-white/95 backdrop-blur-sm border border-slate-200/90 rounded-2xl overflow-hidden hover:border-amber-400 hover:shadow-lg transition-all duration-300 flex flex-col justify-between"><div class="flex flex-col"><div class="relative h-48 w-full overflow-hidden"><img alt="Seminar Parenting Ramah Anak" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrChE4DtM0pRwcM3Kj4mqlFJlvu2d8tDaX_RKzBIoA5a2S0rFVpkHQ2I-4HKN4w6uoIcnV6QJ8jXXSNgonRNdBnTeTNvBEBSJoAQAYeCKjwzxCwegtW2KwSq3ypxB1X1gx9FMemTwFJy9V8jeaRpCSWxNFXHkcWvJru3vQ2Zuvmp7qktJPlHdL_wNfeS6e9UFZZR0T4hGKASHdhflJdZAS-iN0Bjp_luXFUAZuPaxElf"><div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div><div class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-emerald-600 text-white text-xs font-bold shadow-sm">Keluarga &amp; Sakinah</div><div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white font-mono"><span class="flex items-center gap-1.5 bg-black/40 backdrop-blur-md px-2 py-0.5 rounded"><span class="material-symbols-outlined text-[14px] text-emerald-400">schedule</span>09:00 - 11:30 WIB</span><span class="bg-emerald-500/90 text-white font-sans font-bold px-2 py-0.5 rounded text-[11px]">Sesi Interaktif</span></div></div><div class="p-5 space-y-3"><h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors leading-snug">Menemani Generasi Alpha: Kurikulum Adab &amp; Literasi Digital Anak</h3><p class="text-xs text-slate-600 leading-relaxed line-clamp-2">Panduan praktis ketahanan keluarga di era algoritma media sosial dan bimbingan akhlakul karimah sejak dini.</p><div class="pt-2 flex items-center gap-3 border-t border-slate-100"><div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-xs shadow-xs">DR</div><div class="flex-1 min-w-0"><div class="text-xs font-bold text-slate-900 truncate">dr. Aisyah Dahlan &amp; Tim</div><div class="text-[11px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-emerald-600">meeting_room</span>Aula Sakinah Lt. 1</div></div></div></div></div><div class="px-5 pb-5 pt-3 flex items-center justify-between border-t border-slate-100 bg-slate-50/50"><span class="text-xs text-emerald-700 font-semibold flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">child_care</span>Daycare Tersedia</span><button class="px-4 py-2 rounded-xl bg-slate-200/80 hover:bg-slate-300/80 text-slate-900 font-bold text-xs shadow-xs transition-all transform hover:-translate-y-0.5 cursor-pointer flex items-center gap-1" onclick="openJoinModal()"><span>Daftar Hadir</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></button></div></div></div>
+</div>
+</section>
+<!-- ================= POINT 4: LAPORAN ARTIKEL ================= -->
+<section class="max-w-7xl mx-auto px-6 sm:px-10 py-16" id="berita"><div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8"><div><span class="text-xs font-bold uppercase tracking-wider text-amber-600">Informasi &amp; Transparansi</span><h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Berita &amp; Laporan</h2><p class="text-xs sm:text-sm text-slate-500 mt-1">Kabar kegiatan masjid, laporan akuntansi penyaluran infaq zakat, dan kemaslahatan santri.</p></div><a class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors" href="#berita"><span>Lihat Semua Berita</span><span class="material-symbols-outlined text-[16px]">arrow_forward</span></a></div><div class="grid grid-cols-1 md:grid-cols-3 gap-6"><article class="bg-white border border-slate-200/80 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col group"><div class="h-48 w-full overflow-hidden relative"><img alt="Penyaluran ZISWAF" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpIzGpSa1YnTL8ri5jHyYqNnekG32xeemDyscLTv5lbmpSoBFQLzBYUDzK1-5v7h7OF6B0rF83NzxskvMklrbujCwshYCikIMDMl_J2BAluZmaVu36ZznPfGOXcn0OtHK2aJ1Ze3keV22Ro7hDNVXaIZ2h5TNYmeSeLnrqT1dB-h4BlVdY7V-cOqEQPiB-9WQsbuuukpTOgFt55WmuI-EqiIUb6exc14s1HoN37hQ"><div class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-white/95 backdrop-blur-sm text-amber-800 text-[11px] font-bold shadow-xs">Laporan ZISWAF</div></div><div class="p-6 flex-1 flex flex-col justify-between space-y-3"><div><span class="text-[11px] text-slate-500 font-medium">14 Oktober 2025 • Kas Transparan</span><h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors mt-1 leading-snug">Penyaluran Rp 480 Juta Zakat: 60 Usaha Jamaah Dhuafa Diberdayakan</h3><p class="text-xs text-slate-600 mt-2 line-clamp-3 leading-relaxed">Pencatatan akuntansi otomatis kas masjid terverifikasi kantor akuntan publik, disalurkan langsung bagi modal usaha dhuafa.</p></div><div class="pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500"><span>Status: Terverifikasi KAP</span><span class="text-amber-700 font-semibold group-hover:underline">Baca Rilis →</span></div></div></article><article class="bg-white border border-slate-200/80 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col group"><div class="h-48 w-full overflow-hidden relative"><img alt="Eco Masjid Hijau" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeGYRP4JI30QEDPeGD7zAQjkuoh2J4KdhVY1FIuGWXSRLl4kW6ad4kw2nWwA2oIaax8nCiMoI3vdLLGJo_0xHexJlVfJvzTe3mZvsfP9JXFGz4bQTOwR3i3iDCjCBpY1xutQVpydP_FzxXtriRQbfZfIrnmxU5v-eUDSAe23R_alAxyVSUk4OQx44YBB7ioOeHd7RNzfyUYspLeMXsykidkS3-MoREAhyJ8vSNOLs"><div class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-white/95 backdrop-blur-sm text-emerald-800 text-[11px] font-bold shadow-xs">Eco-Masjid</div></div><div class="p-6 flex-1 flex flex-col justify-between space-y-3"><div><span class="text-[11px] text-slate-500 font-medium">08 Oktober 2025 • Mandiri Energi</span><h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors mt-1 leading-snug">Pencapaian 70% Energi Mandiri Panel Surya &amp; Daur Ulang Air Wudhu</h3><p class="text-xs text-slate-600 mt-2 line-clamp-3 leading-relaxed">Inisiatif lingkungan ramah iklim masjid raya dan kebun hidroponik produktif yang dirawat harian oleh santri IDN.</p></div><div class="pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500"><span>Sertifikasi Bangunan Hijau</span><span class="text-amber-700 font-semibold group-hover:underline">Baca Rilis →</span></div></div></article><article class="bg-white border border-slate-200/80 rounded-2xl overflow-hidden hover:shadow-md transition-all flex flex-col group"><div class="h-48 w-full overflow-hidden relative"><img alt="Kajian Fikih Muamalah" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPfcl6odmAgnkkloBFDVXPl01QGwxMgoXM0by5Ooe6yLfR-VosdbYV49bzdMnRFizHA-7R-jHOpxrjcaJZRC1v8lUTme0nnhtniR_MXHalM4jE8VR3L4nYXrNWRBIcXqLYhNesMpAKbN45PpMcaHuvD7poHsd_qv9AErYa7CBdEKp1TWMibwWr2JU4w3SbpKCFFJ0hqvFQFOJS8LgpszYi4_HaRTAz3jEKW39bYag"><div class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-white/95 backdrop-blur-sm text-sky-800 text-[11px] font-bold shadow-xs">Muamalah Kontemporer</div></div><div class="p-6 flex-1 flex flex-col justify-between space-y-3"><div><span class="text-[11px] text-slate-500 font-medium">01 Oktober 2025 • Literasi Syariah</span><h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors mt-1 leading-snug">Panduan Fikih Keuangan Digital: Akad Mudharabah &amp; Transaksi Modern</h3><p class="text-xs text-slate-600 mt-2 line-clamp-3 leading-relaxed">Rangkuman kajian mingguan asatidz fikih untuk pegiat teknologi mengenai keabsahan rukun transaksi digital kontemporer.</p></div><div class="pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500"><span>Modul PDF Tersedia</span><span class="text-amber-700 font-semibold group-hover:underline">Baca Rilis →</span></div></div></article></div></section>
+<!-- ================= POINT 5: ABOUT DEVELOPER ================= -->
+<section class="max-w-7xl mx-auto px-6 sm:px-10 py-16" id="developer">
+<div class="bg-white border border-slate-200/80 rounded-3xl p-6 sm:p-10 shadow-sm">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8"><div><span class="text-xs font-bold uppercase tracking-wider text-amber-600">Tim Pengembang</span><h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">About Developer</h2><p class="text-xs sm:text-sm text-slate-500 mt-1">Tim kontributor profesional pengembang ekosistem platform digital Noor Mosque &amp; IDN.</p></div><div class="text-xs font-medium text-slate-600 flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-emerald-600">check_circle</span><span>Open Ecosystem &amp; Community Driven</span></div></div>
+<!-- 4 Profil Simpel, Bersih, Profesional Sesuai Brief -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"><div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 text-center flex flex-col items-center hover:shadow-md transition-all"><div class="w-20 h-20 rounded-2xl overflow-hidden mb-3 border border-slate-200 shadow-xs"><img alt="Ahmad Syarif" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyrgnjuYjfMHI8n_4caPoAjYkq0uJD7jcNCDSJmflRLwy7W92ZwaIBE_ogYO2XbzLtVX7PGsXAFencYs4R67uTfiaGL-aBtqCVOn15sIGtG1-OOi-JR27bzXYwtrhLJ4501-_-_GDrV-5a-lQ1dAfLiyrcqhhN17pWoWCxWkV9S_L7j0lXZvFF1ZK0fJknq97yJrz1IrXilq3YNGU96zrXSQHUA6MQMA3l_Iuiu9c"></div><h4 class="text-sm font-bold text-slate-900">Ahmad Syarif, S.Kom</h4><p class="text-xs text-amber-700 font-semibold mt-0.5">Lead Fullstack Engineer</p><p class="text-xs text-slate-600 mt-2 leading-relaxed">Pengembang sistem jadwal sholat terintegrasi, API hisab, dan arsitektur aplikasi.</p></div><div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 text-center flex flex-col items-center hover:shadow-md transition-all"><div class="w-20 h-20 rounded-2xl overflow-hidden mb-3 border border-slate-200 shadow-xs"><img alt="Dr. Ir. Zaki Al-Faruqi" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNOq4Yjwd_X70HVB_9G0T-iCK9FOUDD4F7Mc80aMIDNSxQP2e8GOeK57HhyvpmhfRXP8ytwIwTnSdtUZUQU4AT9PJLpBqnjWcsJ3TXv2aKxIP5PxXfRLw3r8yZjIqW3Ixmk5MKP5u4f4n6Y9vKC6G_xPH_SUhePa65nYvaBrutU2j9g24xXxrBdRe4qK7FblvtoFiP5C7AO9X0AhF-w_pbC2RYaLMJaaYW475bOYM"></div><h4 class="text-sm font-bold text-slate-900">Dr. Ir. Zaki Al-Faruqi</h4><p class="text-xs text-amber-700 font-semibold mt-0.5">Falakiyah Algorithmist</p><p class="text-xs text-slate-600 mt-2 leading-relaxed">Peneliti hisab astronomi Islam akurasi tinggi dan sinkronisasi arah kiblat.</p></div><div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 text-center flex flex-col items-center hover:shadow-md transition-all"><div class="w-20 h-20 rounded-2xl overflow-hidden mb-3 border border-slate-200 shadow-xs"><img alt="Maryam Hanifah" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3FD8Qme8LAgQO8UBvK-eNVtsmn4YhNlUY070BoEev3GdgtYu_zV1oUmVuIyxCJJ4c9te50jdB-eTNUpANSa3LjsBqg4LbfC9I-vDgiGd1slgEzFTYAy-4TTIhtoA3AVbM0TqRJNED6wTF2bmzPYUqRO_zLgifXNl3D4pgqQvjP4Nz6xIsqOWjELCQuZa-4jhp9zAZspi150H99LYX0mtl-jZFg8zh--4tvzFQyOA"></div><h4 class="text-sm font-bold text-slate-900">Maryam Hanifah, B.Des</h4><p class="text-xs text-amber-700 font-semibold mt-0.5">Lead UI/UX Designer</p><p class="text-xs text-slate-600 mt-2 leading-relaxed">Perancang sistem desain visual sakinah, ramah aksesibilitas, dan tipografi jelas.</p></div><div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 text-center flex flex-col items-center hover:shadow-md transition-all"><div class="w-20 h-20 rounded-2xl overflow-hidden mb-3 border border-slate-200 shadow-xs"><img alt="Faris Rahman" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ32Kcm8NJcZwQRnTbZ2Jux5s6tNn6XX1DxN5A6eJdLKxrUjRRMZvh8SXOG2JNlOCSKXaHikhNf7iGkYLulrYADCiYCSvqmdnjZu_nyaYJxC7-uYx5b3UsAEjkhOUliCOCqNwnoRS-dne0CiFr6yeH9R4lGao-bVkDtjItPxL9yN2PmrzxR9G0xXV8Y9wBnsjQJJaga0OqzR7hCYdwBf9LCZC3_sjg_Guy-gM_BXg"></div><h4 class="text-sm font-bold text-slate-900">Faris Rahman, MT</h4><p class="text-xs text-amber-700 font-semibold mt-0.5">DevOps &amp; Infrastructure</p><p class="text-xs text-slate-600 mt-2 leading-relaxed">Pengelola keandalan server 24/7, enkripsi data donasi, dan jaringan cloud masjid.</p></div></div><div class="mt-8 pt-8 border-t border-slate-200/80 bg-gradient-to-r from-amber-500/10 via-slate-50 to-sky-500/10 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6"><div class="space-y-1 text-center sm:text-left"><div class="inline-flex items-center gap-2 text-xs font-bold text-amber-700 uppercase tracking-wider"><span class="material-symbols-outlined text-[16px]">handshake</span><span>Kolaborasi Terbuka &amp; Riset Bersama</span></div><h3 class="text-lg sm:text-xl font-extrabold text-slate-900">Tertarik Berkontribusi atau Menghubungi Tim Pengembang?</h3><p class="text-xs sm:text-sm text-slate-600 max-w-xl">Kami membuka pintu bagi talenta teknologi, pegiat dakwah, desainer UI/UX, dan peneliti astronomi hisab untuk bersama-sama mengembangkan ekosistem digital Masjid Al-Furqon &amp; IDN Boarding School.</p></div><div class="flex flex-wrap items-center gap-3 shrink-0"><button onclick="openJoinModal()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs shadow-md shadow-amber-500/20 transition-all transform hover:-translate-y-0.5 flex items-center gap-2 cursor-pointer"><span class="material-symbols-outlined text-[18px]">mail</span><span>Get in Touch</span></button><a href="https://wa.me/6281234567890?text=Assalamu'alaikum%20Tim%20Developer%20Masjid%20Al-Furqon%20IDN" target="_blank" class="px-5 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-200/90 font-semibold text-xs shadow-sm transition-all transform hover:-translate-y-0.5 flex items-center gap-2 cursor-pointer"><span class="material-symbols-outlined text-[18px] text-emerald-600">chat</span><span>WhatsApp Dev</span></a></div></div>
+</div>
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="border-t border-slate-200/80 bg-white mt-12"><div class="max-w-7xl mx-auto px-6 sm:px-10 py-12"><div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10"><div class="space-y-3 md:col-span-1"><div class="flex items-center gap-2.5"><div class="w-8 h-8 rounded-lg bg-amber-500 flex items-center justify-center text-white font-bold"><span class="material-symbols-outlined text-[18px]">mosque</span></div><span class="font-bold text-base text-slate-900">Noor Mosque &amp; IDN</span></div><p class="text-xs text-slate-500 leading-relaxed">Integrasi ibadah masjid raya, pondok pesantren modern IDN Boarding School, dan pemanfaatan sains teknologi untuk kemajuan umat.</p></div><div class="space-y-2"><div class="text-xs font-bold text-slate-900 uppercase tracking-wider">Navigasi Cepat</div><ul class="space-y-2 text-xs text-slate-500"><li><a class="hover:text-amber-600 transition-colors" href="#">Beranda</a></li><li><button class="hover:text-amber-600 transition-colors cursor-pointer" onclick="openPrayerModal()">Waktu Sholat</button></li><li><a class="hover:text-amber-600 transition-colors" href="#agenda">Agenda Kajian</a></li><li><a class="hover:text-amber-600 transition-colors" href="#berita">Berita &amp; Laporan</a></li></ul></div><div class="space-y-2"><div class="text-xs font-bold text-slate-900 uppercase tracking-wider">Pendidikan &amp; Dakwah</div><ul class="space-y-2 text-xs text-slate-500"><li><a class="hover:text-amber-600 transition-colors" href="#tentang">IDN Boarding School</a></li><li><a class="hover:text-amber-600 transition-colors" href="#tentang">Kurikulum Tahfidz &amp; IT</a></li><li><a class="hover:text-amber-600 transition-colors" href="#berita">Kabar ZISWAF Produktif</a></li><li><a class="hover:text-amber-600 transition-colors" href="#developer">About Developer</a></li></ul></div><div class="space-y-2"><div class="text-xs font-bold text-slate-900 uppercase tracking-wider">Sekretariat</div><p class="text-xs text-slate-500 leading-relaxed">Kompleks Noor Mosque &amp; IDN Boarding School, Jl. Harapan No. 7, Jakarta Selatan</p><div class="flex items-center gap-2 text-xs text-slate-600 pt-1"><span class="material-symbols-outlined text-[16px] text-amber-600">mail</span><span>salam@noormosque-idn.sch.id</span></div></div></div><div class="pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3"><p>© 2025 Noor Mosque &amp; IDN Boarding School. Hak Cipta Dilindungi.</p><div class="flex items-center gap-4"><button class="hover:text-amber-700 transition-colors cursor-pointer" onclick="openJoinModal()">Pendaftaran Komunitas</button><button class="hover:text-amber-700 transition-colors cursor-pointer" onclick="openPrayerModal()">Jadwal Sholat Fardhu</button></div></div></div></footer>
+</div>
+<!-- ================= POPUP MODAL: JADWAL SHOLAT FARDHU INTERAKTIF ================= -->
+<!-- Sesuai POINT 1 brief: Popup jadwal sholat 5 waktu, waktu adzan, countdown, imam & iqomah -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-md transition-opacity duration-300" id="prayer-modal">
+<div class="relative w-full max-w-xl bg-slate-900 text-white rounded-3xl border border-white/20 shadow-2xl overflow-hidden transform transition-all duration-300 scale-95 opacity-0" id="prayer-modal-card">
+<!-- Modal Header -->
+<div class="bg-gradient-to-r from-slate-900 via-primary to-slate-900 px-6 py-5 border-b border-white/10 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">schedule</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-white">Jadwal Waktu Sholat Fardhu</h3>
+<p class="text-xs text-slate-300">DKI Jakarta &amp; Sekitarnya • Kemenag RI</p>
+</div>
+</div>
+<button aria-label="Tutup" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 hover:text-white flex items-center justify-center transition-colors" onclick="closePrayerModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Active Next Prayer Highlight with Countdown -->
+<div class="p-4 bg-amber-500/10 border-b border-amber-500/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+<div class="flex items-center gap-3">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
+</span>
+<div>
+<span class="text-xs text-amber-300 font-semibold uppercase tracking-wider">Menuju Sholat Berikutnya:</span>
+<div class="text-base font-extrabold text-white">Ashar 15:18 WIB • Tersisa <span class="font-mono text-amber-400" id="prayer-countdown">00:34:48</span></div>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold">
+          Jeda Iqomah: 10 Menit
+        </span>
+</div>
+<!-- 5 Waktu Sholat + Syuruq Grid -->
+<div class="p-6 space-y-3">
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+<!-- Subuh -->
+<div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex flex-col justify-between">
+<div class="flex items-center justify-between text-xs font-semibold text-slate-400">
+<span>Subuh</span>
+<span class="material-symbols-outlined text-[16px] text-sky-400">nights_stay</span>
+</div>
+<div class="my-2">
+<span class="text-xl font-bold text-white">04:32</span>
+<span class="text-[10px] text-slate-400 block">Iqomah 04:42</span>
+</div>
+<span class="text-[10px] text-slate-500">Selesai</span>
+</div>
+<!-- Syuruq -->
+<div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex flex-col justify-between">
+<div class="flex items-center justify-between text-xs font-semibold text-slate-400">
+<span>Syuruq</span>
+<span class="material-symbols-outlined text-[16px] text-amber-400">wb_sunny</span>
+</div>
+<div class="my-2">
+<span class="text-xl font-bold text-white">05:48</span>
+<span class="text-[10px] text-slate-400 block">Terbit Matahari</span>
+</div>
+<span class="text-[10px] text-slate-500">Selesai</span>
+</div>
+<!-- Dzuhur -->
+<div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex flex-col justify-between">
+<div class="flex items-center justify-between text-xs font-semibold text-slate-400">
+<span>Dzuhur</span>
+<span class="material-symbols-outlined text-[16px] text-amber-300">light_mode</span>
+</div>
+<div class="my-2">
+<span class="text-xl font-bold text-white">11:58</span>
+<span class="text-[10px] text-slate-400 block">Iqomah 12:08</span>
+</div>
+<span class="text-[10px] text-slate-500">Selesai</span>
+</div>
+<!-- Ashar (Active) -->
+<div class="p-3.5 rounded-xl bg-amber-400/20 border-2 border-amber-400 flex flex-col justify-between shadow-lg shadow-amber-400/10">
+<div class="flex items-center justify-between text-xs font-bold text-amber-300">
+<span>Ashar</span>
+<span class="px-1.5 py-0.5 rounded bg-amber-400 text-slate-950 text-[9px] font-extrabold">BERIKUTNYA</span>
+</div>
+<div class="my-2">
+<span class="text-xl font-extrabold text-white">15:18</span>
+<span class="text-[10px] text-amber-200 block">Iqomah 15:28</span>
+</div>
+<span class="text-[10px] text-amber-300 font-semibold">41m lagi</span>
+</div>
+<!-- Maghrib -->
+<div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex flex-col justify-between">
+<div class="flex items-center justify-between text-xs font-semibold text-slate-400">
+<span>Maghrib</span>
+<span class="material-symbols-outlined text-[16px] text-orange-400">wb_twilight</span>
+</div>
+<div class="my-2">
+<span class="text-xl font-bold text-white">18:02</span>
+<span class="text-[10px] text-slate-400 block">Iqomah 18:12</span>
+</div>
+<span class="text-[10px] text-slate-400">03j 21m lagi</span>
+</div>
+<!-- Isya -->
+<div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex flex-col justify-between">
+<div class="flex items-center justify-between text-xs font-semibold text-slate-400">
+<span>Isya</span>
+<span class="material-symbols-outlined text-[16px] text-indigo-400">dark_mode</span>
+</div>
+<div class="my-2">
+<span class="text-xl font-bold text-white">19:14</span>
+<span class="text-[10px] text-slate-400 block">Iqomah 19:24</span>
+</div>
+<span class="text-[10px] text-slate-400">04j 33m lagi</span>
+</div>
+</div>
+<!-- Info Imam & Muadzin Bertugas Hari Ini -->
+<div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-xs">
+<div class="flex items-center justify-between text-amber-300 font-semibold pb-1.5 border-b border-white/10">
+<span>Petugas Sholat Hari Ini</span>
+<span class="text-slate-400 font-normal">Senin, 14 Shafar 1447 H</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-2 text-slate-300">
+<div>Imam: <strong class="text-white">Ust. M. Ridwan Al-Hafidz</strong></div>
+<div>Muadzin: <strong class="text-white">Bilal Santri IDN Tech</strong></div>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="bg-white/5 px-6 py-4 border-t border-white/10 flex items-center justify-end">
+<button class="px-5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors" onclick="closePrayerModal()">
+          Tutup
+        </button>
+</div>
+</div>
+</div>
+<!-- ================= POPUP MODAL: GABUNG ================= -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-md transition-opacity duration-300" id="join-modal">
+<div class="relative w-full max-w-md bg-slate-900 text-white rounded-3xl border border-white/20 shadow-2xl overflow-hidden transform transition-all duration-300 scale-95 opacity-0" id="join-modal-card">
+<div class="bg-gradient-to-r from-amber-500 to-amber-600 px-6 py-5 text-slate-950 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-slate-950/20 flex items-center justify-center text-slate-950">
+<span class="material-symbols-outlined text-[24px]">group_add</span>
+</div>
+<div>
+<h3 class="text-base font-bold">Gabung Bersama Noor</h3>
+<p class="text-xs text-slate-900 font-medium">Komunitas jamaah, santri &amp; inovasi</p>
+</div>
+</div>
+<button aria-label="Tutup" class="w-8 h-8 rounded-full bg-black/10 hover:bg-black/20 text-slate-950 flex items-center justify-center transition-colors" onclick="closeJoinModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<form class="p-6 space-y-4" onsubmit="handleJoinSubmit(event)">
+<div>
+<label class="block text-xs font-bold text-slate-300 mb-1">Nama Lengkap</label>
+<input class="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/20 text-white text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all placeholder:text-slate-500" placeholder="Nama sesuai KTP/identitas" required="" type="text">
+</div>
+<div>
+<label class="block text-xs font-bold text-slate-300 mb-1">Nomor WhatsApp Aktif</label>
+<input class="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/20 text-white text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all placeholder:text-slate-500" placeholder="0812-xxxx-xxxx" required="" type="tel">
+</div>
+<div>
+<label class="block text-xs font-bold text-slate-300 mb-1">Kategori Pendaftaran</label>
+<select class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all">
+<option>Jamaah Kajian &amp; Majelis</option>
+<option>Wali Santri / Calon Santri IDN</option>
+<option>Relawan Developer &amp; Sains</option>
+<option>Donatur Infaq &amp; Wakaf</option>
+</select>
+</div>
+<div class="pt-2 flex items-center justify-end gap-3">
+<button class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold text-white transition-colors" onclick="closeJoinModal()" type="button">
+            Batal
+          </button>
+<button class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-slate-950 font-bold text-xs shadow-md transition-all" type="submit">
+            Kirim Pendaftaran
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- ================= JAVASCRIPT LOGIC ================= -->
+<script>
+    // 1. Modal Waktu Sholat
+    function openPrayerModal() {
+      const modal = document.getElementById('prayer-modal');
+      const card = document.getElementById('prayer-modal-card');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => {
+        card.classList.remove('scale-95', 'opacity-0');
+        card.classList.add('scale-100', 'opacity-100');
+      }, 10);
+    }
+
+    function closePrayerModal() {
+      const modal = document.getElementById('prayer-modal');
+      const card = document.getElementById('prayer-modal-card');
+      card.classList.remove('scale-100', 'opacity-100');
+      card.classList.add('scale-95', 'opacity-0');
+      setTimeout(() => {
+        modal.classList.remove('flex');
+        modal.classList.add('hidden');
+      }, 200);
+    }
+
+    // 2. Modal Gabung
+    function openJoinModal() {
+      const modal = document.getElementById('join-modal');
+      const card = document.getElementById('join-modal-card');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => {
+        card.classList.remove('scale-95', 'opacity-0');
+        card.classList.add('scale-100', 'opacity-100');
+      }, 10);
+    }
+
+    function closeJoinModal() {
+      const modal = document.getElementById('join-modal');
+      const card = document.getElementById('join-modal-card');
+      card.classList.remove('scale-100', 'opacity-100');
+      card.classList.add('scale-95', 'opacity-0');
+      setTimeout(() => {
+        modal.classList.remove('flex');
+        modal.classList.add('hidden');
+      }, 200);
+    }
+
+    function handleJoinSubmit(e) {
+      e.preventDefault();
+      alert('Alhamdulillah! Pendaftaran berhasil dikirim. Pengurus Noor Mosque & IDN akan segera menghubungi antum via WhatsApp.');
+      closeJoinModal();
+    }
+
+    // Close on outside click & Escape key
+    window.addEventListener('click', (e) => {
+      if (e.target === document.getElementById('prayer-modal')) closePrayerModal();
+      if (e.target === document.getElementById('join-modal')) closeJoinModal();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closePrayerModal();
+        closeJoinModal();
+      }
+    });
+
+    // 3. Filter Daily Agenda Hari (Senin - Ahad)
+    const agendaData = {
+      'Senin': [
+        { type: 'Kajian Maghrib', color: 'amber', time: '18:30 - 20:00 WIB', title: 'Tazkiyatun Nafs: Menemukan Ketenangan di Era Distraksi Digital', desc: 'Penyucian jiwa berbasis Kitab Al-Hikam dan relevansinya bagi rutinitas harian umat.', speaker: 'Ust. Hilman Fauzi, M.E.Sy', loc: 'Ruang Sholat Utama', seats: '142 Jamaah' },
+        { type: 'Lab IDN Tech', color: 'sky', time: '16:00 - 17:30 WIB', title: 'Build Ethical AI: Pemanfaatan Model Bahasa untuk Studi Fikih', desc: 'Praktik machine learning bersama santri IDN untuk kemudahan akses rujukan fatwa.', speaker: 'Tim Santri IDN Tech', loc: 'Lab Komputer Lt. 2', seats: 'Sisa 8 Kursi' },
+        { type: 'Keluarga & Sakinah', color: 'emerald', time: '09:00 - 11:00 WIB', title: 'Menemani Generasi Alpha: Kurikulum Adab & Literasi Digital Anak', desc: 'Panduan praktis ketahanan keluarga di era algoritma media sosial.', speaker: 'dr. Aisyah Dahlan & Tim', loc: 'Aula Sakinah', seats: 'Daycare Tersedia' }
+      ],
+      'Selasa': [
+        { type: 'Tahfidz Al-Qur\'an', color: 'amber', time: '05:30 - 06:45 WIB', title: 'Halaqah Shubuh: Mutqin 30 Juz & Sanad Riwayat Hafsh', desc: 'Talaqqi dan setoran hafalan santri berasrama terbuka untuk disimak jamaah umum.', speaker: 'Syaikh Abdul Karim Al-Yamani', loc: 'Mihrab Utama', seats: 'Shaf Terbuka' },
+        { type: 'Fikih Muamalah', color: 'sky', time: '19:30 - 20:45 WIB', title: 'Tanya Jawab Syariah: Akad Kerja Digital & Remote Global', desc: 'Pembedahan klausul kontrak kerja internasional dan mata uang kripto menurut MUI.', speaker: 'Ust. Erwandi Tarmizi, Ph.D', loc: 'Ruang Sholat Utama', seats: '210 Terdaftar' },
+        { type: 'Workshop IT Santri', color: 'emerald', time: '14:00 - 16:00 WIB', title: 'DevOps & Linux Server untuk Santri IDN Pemula', desc: 'Pengenalan terminal bash, arsitektur server awan, dan pengelolaan sistem terdistribusi.', speaker: 'Faris Rahman, MT', loc: 'Lab IDN Lt. 2', seats: 'Sisa 5 Kursi' }
+      ],
+      'Rabu': [
+        { type: 'Kajian Sirah Nabawiyah', color: 'amber', time: '18:30 - 20:00 WIB', title: 'Kepemimpinan Rasulullah dalam Membangun Peradaban Madinah', desc: 'Studi strategi diplomatik dan pembinaan karakter generasi awal Islam.', speaker: 'Ust. Bachtiar Nasir, Lc', loc: 'Ruang Sholat Utama', seats: '180 Jamaah' },
+        { type: 'Workshop IoT Masjid', color: 'sky', time: '16:00 - 17:30 WIB', title: 'Otomasi Sensor Energi Panel Surya & Air Wudhu', desc: 'Riset sensor IoT hemat energi karya santri IDN untuk efisiensi fasilitas publik.', speaker: 'Ahmad Syarif, S.Kom', loc: 'Lab Hardware IDN', seats: 'Sisa 4 Kursi' },
+        { type: 'Kajian Muslimah', color: 'emerald', time: '09:30 - 11:30 WIB', title: 'Manajemen Waktu Muslimah Profesional & Pengasuhan Anak', desc: 'Kiat menjaga adab islami di tengah kesibukan karier dan peradaban modern.', speaker: 'Ustadzah Oki Setiana Dewi', loc: 'Aula Muslimah Lt. 2', seats: 'Khusus Wanita' }
+      ],
+      'Kamis': [
+        { type: 'Kajian Hadits Arba\'in', color: 'amber', time: '18:30 - 19:45 WIB', title: 'Kupas Tuntas Hadits 1 - 10: Keikhlasan Niat dalam Berkarya', desc: 'Pondasi utama amal dan adab penuntut ilmu dalam menyikapi kemajuan zaman.', speaker: 'Ust. Adi Hidayat, Lc., M.A.', loc: 'Ruang Sholat Utama', seats: 'Live YouTube' },
+        { type: 'Bimbingan Santri', color: 'sky', time: '16:00 - 17:30 WIB', title: 'Algoritma Pemrograman Kompetitif: Dynamic Programming', desc: 'Latihan intensif santri IDN menghadapi olimpiade informatika nasional.', speaker: 'Coach IDN Boarding', loc: 'Lab Komputer Lt. 2', seats: 'Santri IDN' },
+        { type: 'Doa & Dzikir Bersama', color: 'emerald', time: '20:00 - 21:00 WIB', title: 'Majelis Doa Asmaul Husna Malam Jumat', desc: 'Rangkaian muhasabah dan munajat kebaikan untuk negeri serta kemaslahatan ummat.', speaker: 'Dewan Asatidz Noor', loc: 'Ruang Sholat Utama', seats: 'Umum' }
+      ],
+      'Jumat': [
+        { type: 'Khutbah Jumat', color: 'amber', time: '11:45 - 12:45 WIB', title: 'Inovasi Teknologi Sebagai Wasilah Dakwah dan Kemandirian Bangsa', desc: 'Menghidupkan kembali etos keilmuan Islam di era transformasi peradaban digital.', speaker: 'Prof. Dr. Din Syamsuddin', loc: 'Ruang Sholat Utama', seats: 'Shaf Terbuka' },
+        { type: 'Jumat Berkah', color: 'emerald', time: '12:45 - 13:45 WIB', title: 'Sedekah Makan Siang Bergizi & Pembagian Sembako Mustahiq', desc: 'Program khidmat berkala dari infaq jamaah untuk 600 penerima manfaat sekitar masjid.', speaker: 'Relawan Dapur Berkah', loc: 'Pelataran Masjid', seats: 'Gratis' },
+        { type: 'Kajian Malam Pekan', color: 'sky', time: '18:30 - 20:30 WIB', title: 'Tafsir Surat Al-Kahfi: Menjaga Aqidah dari Ujian Akhir Zaman', desc: 'Pelajaran tentang benteng spiritual pemuda di era disrupsi teknologi informasi.', speaker: 'Ust. Salim A. Fillah', loc: 'Ruang Sholat Utama', seats: '350 Jamaah' }
+      ],
+      'Sabtu': [
+        { type: 'Subuh Berjamaah Akbar', color: 'amber', time: '04:15 - 06:30 WIB', title: 'Gerakan Sholat Subuh Berjamaah & Kajian Tabligh Tematik', desc: 'Dilanjutkan sarapan pagi bersama seluruh keluarga santri dan warga sekitar.', speaker: 'Ust. Dr. Syafiq Riza Basalamah', loc: 'Ruang Sholat Utama', seats: 'Keluarga' },
+        { type: 'Coding Bootcamp Remaja', color: 'sky', time: '09:00 - 12:00 WIB', title: 'Belajar Bikin Aplikasi Mobile Adzan & Doa Sendiri', desc: 'Workshop pemrograman praktis Flutter untuk anak-anak dan remaja masjid.', speaker: 'Instruktur IDN Boarding', loc: 'Tech Hub Noor', seats: 'Khusus Pelajar' },
+        { type: 'Klinik Thibbun Nabawi', color: 'emerald', time: '13:00 - 16:00 WIB', title: 'Pemeriksaan Kesehatan Gratis & Terapi Herbal Syariah', desc: 'Layanan medis cuma-cuma oleh tim dokter muslim sukarelawan Noor Sanctuary.', speaker: 'Tim Dokter Peduli Noor', loc: 'Poliklinik Masjid', seats: 'Terbuka Umum' }
+      ],
+      'Ahad': [
+        { type: 'Kajian Parenting Ahad Dhuha', color: 'amber', time: '08:30 - 11:00 WIB', title: 'Mencetak Santri Penghafal Qur\'an yang Mandiri dan Bertauhid Kuat', desc: 'Strategi pola asuh holistik rumah dan asrama IDN Boarding School.', speaker: 'Ust. Bendri Jaisyurrahman', loc: 'Aula Serbaguna', seats: 'Wali Santri & Umum' },
+        { type: 'Demo Day Karya Santri', color: 'sky', time: '13:30 - 15:30 WIB', title: 'Pameran Showcase Proyek Aplikasi & Robotika Santri IDN', desc: 'Presentasi hasil karya riset software open-source santri di hadapan publik dan praktisi IT.', speaker: 'Santri IDN All Guild', loc: 'Auditorium IDN', seats: 'Terbuka Terbatas' },
+        { type: 'Kajian Rutin Riyadhis Shalihin', color: 'emerald', time: '18:30 - 20:00 WIB', title: 'Adab Berinteraksi Sesama Muslim dan Memelihara Hak Tetangga', desc: 'Mempererat tali ukhuwah islamiyah dan kerukunan warga di lingkungan sekitar masjid.', speaker: 'Ust. Yazid bin Abdul Qadir', loc: 'Ruang Sholat Utama', seats: 'Umum' }
+      ]
+    };
+
+    function filterAgenda(day, btn) {
+      // Update Tab Styles
+      const allTabs = document.querySelectorAll('.day-tab');
+      allTabs.forEach(t => {
+        t.className = 'day-tab px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-all shrink-0 cursor-pointer';
+      });
+      btn.className = 'day-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-400 text-slate-950 transition-all shrink-0 cursor-pointer';
+
+      // Render Cards
+      const container = document.getElementById('agenda-cards-container');
+      const items = agendaData[day] || agendaData['Senin'];
+      
+      container.innerHTML = items.map(item => `
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 flex flex-col justify-between hover:border-amber-400/40 transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs">
+              <span class="px-2.5 py-1 rounded-md bg-${item.color === 'amber' ? 'amber-400/10 text-amber-300' : (item.color === 'sky' ? 'sky-400/10 text-sky-300' : 'emerald-400/10 text-emerald-300')} font-bold">${item.type}</span>
+              <span class="text-slate-400 font-mono">${item.time}</span>
+            </div>
+            <h3 class="text-base font-bold text-white leading-snug">${item.title}</h3>
+            <p class="text-xs text-slate-300 leading-relaxed line-clamp-2">${item.desc}</p>
+            <div class="pt-2 flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-white/10 text-amber-300 flex items-center justify-center font-bold text-xs">
+                ${item.speaker.split(' ').map(w => w[0]).slice(0, 2).join('')}
+              </div>
+              <div>
+                <div class="text-xs font-bold text-white">${item.speaker}</div>
+                <div class="text-[11px] text-slate-400">${item.loc}</div>
+              </div>
+            </div>
+          </div>
+          <div class="pt-5 flex items-center justify-between border-t border-white/10 mt-5">
+            <span class="text-xs text-slate-300 font-medium flex items-center gap-1">
+              <span class="material-symbols-outlined text-[15px] text-amber-400">info</span>
+              ${item.seats}
+            </span>
+            <button onclick="openJoinModal()" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold text-white transition-colors">Daftar Hadir</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Countdown Timer Simulator
+    document.addEventListener('DOMContentLoaded', () => {
+      let seconds = 41 * 60 + 24;
+      setInterval(() => {
+        if (seconds > 0) {
+          seconds--;
+          const m = Math.floor(seconds / 60);
+          const s = seconds % 60;
+          const el = document.getElementById('prayer-countdown');
+          if (el) {
+            el.innerText = `00:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+          }
+        }
+      }, 1000);
+    });
+  </script>
+
+
+</body></html>
