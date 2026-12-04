@@ -422,7 +422,7 @@ export default function AgendaPageClient({
                   >
                     <div className="sm:w-52 h-44 sm:h-auto relative shrink-0 overflow-hidden">
                       <img
-                        src={item.imageUrl || "/images/agenda-kajian.jpg"}
+                        src={item.imageUrl || "/images/shaf%20depan%20masjid-real.jpg"}
                         alt={item.title}
                         className="w-full h-full object-cover"
                       />

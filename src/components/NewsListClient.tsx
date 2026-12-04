@@ -212,7 +212,7 @@ export default function NewsListClient({
               >
                 <div className="h-48 w-full overflow-hidden relative">
                   <img
-                    src={art.imageUrl || "/images/news-ecomasjid.jpg"}
+                    src={art.imageUrl || "/images/masjid-real.jpg"}
                     alt={art.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />

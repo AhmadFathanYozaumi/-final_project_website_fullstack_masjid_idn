@@ -76,49 +76,49 @@ function createSeedDatabase(): MasjidDatabase {
       offset: 0,
       title: "Tazkiyatun Nafs: Menemukan Ketenangan di Era Distraksi Digital",
       description:
-        "Kajian penyucian jiwa berbasis Kitab Al-Hikam dan relevansinya bagi rutinitas ibadah santri dan jamaah di era modern.",
+        "Kajian penyucian jiwa berbasis Kitab Al-Hikam di ruang sholat utama Masjid Al-Furqon bersama jamaah dan santri.",
       timeRange: "18:30 - 20:00 WIB",
       speaker: "Ust. Hilman Fauzi, M.E.Sy",
       location: "Ruang Sholat Utama",
       category: "Kajian",
       audience: "Terbuka Umum",
-      imageUrl: "/images/agenda-kajian.jpg",
+      imageUrl: "/images/shaf%20depan%20masjid-real.jpg",
     },
     {
       offset: 0,
-      title: "Build Ethical AI: Pemanfaatan Model Bahasa untuk Studi Fikih",
+      title: "Build Ethical AI: Pemanfaatan Teknologi untuk Studi Fikih",
       description:
-        "Praktik pemrograman dan kecerdasan buatan bersama santri IDN untuk mempermudah penelusuran literatur turots secara amanah.",
+        "Diskusi santai dan praktik teknologi etis bersama santri IDN di serambi terbuka masjid untuk literasi digital Islami.",
       timeRange: "16:00 - 17:30 WIB",
       speaker: "Tim Santri IDN Tech",
-      location: "Lab Komputer IDN Lt. 2",
+      location: "Selasar Serbaguna Masjid",
       category: "Lab IDN Tech",
       audience: "Santri & Pelajar",
-      imageUrl: "/images/idn-coding-lab.jpg",
+      imageUrl: "/images/belakang%20masjid-real.jpg",
     },
     {
       offset: 0,
       title: "Halaqah Maktabah & Murojaah Tahfidz 30 Juz",
       description:
-        "Bimbingan setoran hafalan Al-Qur'an dan talaqqi sanad bersama asatidz musyrif Masjid Al-Furqon.",
+        "Bimbingan setoran hafalan Al-Qur'an dan talaqqi sanad bersama asatidz musyrif di area shaf masjid.",
       timeRange: "08:30 - 10:30 WIB",
       speaker: "Ust. M. Ridwan Al-Hafidz",
-      location: "Maktabah & Mihrab",
+      location: "Shaf Masjid & Maktabah",
       category: "Tahfidz",
       audience: "Santri & Jamaah",
-      imageUrl: "/images/idn-maktabah.jpg",
+      imageUrl: "/images/halakoh-real.jpg",
     },
     {
       offset: 1,
-      title: "Halaqah Subuh: Mutqin 30 Juz & Tadabbur Surat Al-Kahfi",
+      title: "Halaqah Subuh: Mutqin 30 Juz & Tadabbur Al-Qur'an",
       description:
-        "Talaqqi dan penguatan makharijul huruf untuk jamaah umum dan santri berasrama.",
+        "Talaqqi dan penguatan makharijul huruf dengan mushaf wakaf untuk jamaah umum dan santri berasrama.",
       timeRange: "05:30 - 06:45 WIB",
       speaker: "Syaikh Abdul Karim Al-Yamani",
-      location: "Mihrab Utama",
+      location: "Ruang Sholat Utama",
       category: "Tahfidz",
       audience: "Shaf Terbuka",
-      imageUrl: "/images/idn-mentoring.jpg",
+      imageUrl: "/images/al%20qur'an-real.jpg",
     },
     {
       offset: 2,
@@ -130,19 +130,19 @@ function createSeedDatabase(): MasjidDatabase {
       location: "Ruang Sholat Utama",
       category: "Kajian",
       audience: "Terbuka Umum",
-      imageUrl: "/images/agenda-kajian.jpg",
+      imageUrl: "/images/dalam%20mesjid-real.jpg",
     },
     {
       offset: 3,
-      title: "Workshop IoT Masjid: Otomasi Sensor Energi & Air Wudhu",
+      title: "Workshop IoT & Lingkungan Asri: Efisiensi Air Wudhu Masjid",
       description:
-        "Riset kolaboratif santri RPL & TKJ IDN untuk efisiensi konsumsi air wudhu dan pemantauan panel surya masjid.",
+        "Riset kolaboratif santri RPL & TKJ IDN untuk efisiensi air wudhu serta pelestarian lingkungan sekitar masjid.",
       timeRange: "15:45 - 17:15 WIB",
       speaker: "Ahmad Syarif, S.Kom",
-      location: "Laboratorium Coding IDN",
+      location: "Serambi Timur Masjid IDN",
       category: "Lab IDN Tech",
       audience: "Terbatas 25 Peserta",
-      imageUrl: "/images/idn-coding-lab.jpg",
+      imageUrl: "/images/pemandangan%20masjid-real.jpg",
     },
     {
       offset: 4,
@@ -151,34 +151,34 @@ function createSeedDatabase(): MasjidDatabase {
         "Panduan praktis ketahanan keluarga dan adab bermedia sosial bagi orang tua dan wali santri IDN.",
       timeRange: "09:00 - 11:30 WIB",
       speaker: "dr. Aisyah Dahlan & Tim",
-      location: "Aula Sakinah Lt. 1",
+      location: "Aula Serbaguna Masjid",
       category: "Keluarga",
       audience: "Wali Santri & Umum",
-      imageUrl: "/images/idn-mentoring.jpg",
+      imageUrl: "/images/belakang%20masjid-real.jpg",
     },
     {
       offset: 5,
       title: "Jumat Berkah: Berbagi Makan Siang & Sembako Dhuafa",
       description:
-        "Penyaluran infaq Jumat jamaah berupa 450 paket makan siang bergizi dan sembako bagi warga sekitar kompleks masjid.",
+        "Penyaluran infaq Jumat jamaah berupa paket makan siang bergizi dan sembako di pelataran Masjid IDN.",
       timeRange: "12:45 - 13:45 WIB",
       speaker: "Relawan Dapur Berkah IDN",
       location: "Pelataran Masjid Al-Furqon",
       category: "Sosial",
       audience: "Terbuka Umum",
-      imageUrl: "/images/hero-mosque.jpg",
+      imageUrl: "/images/masjid-real.jpg",
     },
     {
       offset: 6,
-      title: "Kajian Parenting & Demo Day Karya Santri IDN",
+      title: "Kajian Adab Penuntut Ilmu & Khataman Al-Qur'an Santri",
       description:
-        "Presentasi aplikasi dakwah dan edukasi karya santri sekaligus silaturahmi wali santri dan pengurus masjid.",
+        "Pembinaan adab, doa bersama, dan silaturahmi wali santri serta pengurus masjid di kompleks IDN Boarding School.",
       timeRange: "09:00 - 12:00 WIB",
-      speaker: "Tim Asatidz & Santri RPL IDN",
-      location: "Auditorium & Masjid Utama",
-      category: "Lab IDN Tech",
+      speaker: "Tim Asatidz & Santri IDN",
+      location: "Masjid Utama IDN",
+      category: "Tahfidz",
       audience: "Wali Santri & Umum",
-      imageUrl: "/images/idn-maktabah.jpg",
+      imageUrl: "/images/rak%20masjid-real.jpg",
     },
   ];
 
@@ -204,14 +204,14 @@ function createSeedDatabase(): MasjidDatabase {
   const articles: ArticleItem[] = [
     {
       id: "art-1",
-      title: "Pencapaian 70% Energi Mandiri Panel Surya & Daur Ulang Air Wudhu",
+      title: "Menjaga Lingkungan Asri & Kebersihan Kompleks Masjid IDN",
       summary:
-        "Inisiatif lingkungan ramah iklim Masjid Al-Furqon dan kebun hidroponik produktif yang dirawat harian oleh santri IDN.",
+        "Inisiatif perawatan taman masjid, area persawahan hijau sekitar pondok, dan pengelolaan kebersihan lingkungan oleh santri.",
       content:
-        "Alhamdulillah, program Eco-Masjid di Masjid Al-Furqon & IDN Boarding School telah mencapai 70% kemandirian energi listrik pada jam operasional siang melalui instalasi 24 panel surya di kanopi halaman timur.\n\nSelain efisiensi energi, air bekas wudhu jamaah kini dialirkan melalui sistem filtrasi alami bertingkat menuju kolam penyiraman taman masjid dan kebun hidroponik santri. Seluruh data pemakaian listrik dan debit air dicatat secara berkala oleh tim santri IDN Tech agar masjid semakin hemat dan berkelanjutan.",
+        "Alhamdulillah, lingkungan sekitar Masjid Al-Furqon & IDN Boarding School senantiasa terjaga keasriannya dengan hamparan sawah hijau dan perbukitan yang menyejukkan suasana ibadah.\n\nSetiap pekan, santri dan pengurus masjid bergotong-royong merawat taman, jalur setapak pelataran, serta menjaga kebersihan serambi masjid agar jamaah merasa nyaman beribadah maupun bermurojaah di teras masjid.",
       type: "news",
-      categoryTag: "Eco-Masjid",
-      imageUrl: "/images/news-ecomasjid.jpg",
+      categoryTag: "Lingkungan Masjid",
+      imageUrl: "/images/pemandangan%20masjid-real.jpg",
       authorId: userAzzamId,
       authorName: "Azzam Al-Fatih",
       createdAt: new Date(Date.now() - 2 * 86_400_000).toISOString(),
@@ -222,7 +222,7 @@ function createSeedDatabase(): MasjidDatabase {
           authorName: "Ust. Ahmad Fauzan",
           authorRole: "admin",
           content:
-            "MasyaAllah, terima kasih kepada tim santri RPL & DKM yang terus mengawal efisiensi energi masjid kita.",
+            "MasyaAllah, terima kasih kepada seluruh santri yang rutin menjaga kebersihan pelataran dan serambi masjid kita.",
           createdAt: new Date(Date.now() - 36 * 3_600_000).toISOString(),
         },
         {
@@ -230,22 +230,22 @@ function createSeedDatabase(): MasjidDatabase {
           authorName: "Muhammad Rayhan",
           authorRole: "user",
           content:
-            "Semoga sistem filtrasi air wudhunya bisa didokumentasikan jadi modul belajar untuk masjid sekitar juga!",
+            "Suasana pagi hari dari serambi masjid benar-benar menenangkan untuk murojaah hafalan!",
           createdAt: new Date(Date.now() - 20 * 3_600_000).toISOString(),
         },
       ],
     },
     {
       id: "art-2",
-      title: "AC Ruang Sholat Utama Sayap Kanan Kurang Dingin Saat Dzuhur",
+      title: "Kipas Angin Ruang Sholat Utama Sayap Kanan Perlu Perawatan",
       summary:
-        "Laporan kondisi pendingin ruangan di area shaf belakang kanan yang mengeluarkan udara hangat ketika jamaah penuh.",
+        "Laporan kondisi kipas angin dinding di area shaf kanan ruang sholat utama yang berputar lambat saat jamaah penuh.",
       content:
-        "Assalamu'alaikum warahmatullahi wabarakatuh, izin melaporkan kepada pengurus DKM Masjid Al-Furqon. Sejak dua hari terakhir pada waktu Dzuhur dan Ashar, unit AC standing nomor 3 di sayap kanan ruang sholat utama terasa kurang dingin dan terdengar bunyi getaran halus pada bagian kipas.\n\nMohon sekiranya dapat dijadwalkan pengecekan atau pembersihan filter agar kekhusyukan jamaah saat sholat berjamaah tetap terjaga, terutama menjelang sholat Jumat.",
+        "Assalamu'alaikum warahmatullahi wabarakatuh, izin melaporkan kepada pengurus DKM Masjid Al-Furqon. Sejak dua hari terakhir pada waktu Dzuhur dan Ashar, kipas angin dinding di tiang sayap kanan ruang sholat utama terasa kurang kencang putarannya dan berdebu di bagian baling-baling.\n\nMohon sekiranya dapat dijadwalkan pembersihan atau pengecekan kelistrikan agar kenyamanan jamaah saat sholat berjamaah tetap terjaga, terutama menjelang sholat Jumat.",
       type: "laporan",
       categoryTag: "Fasilitas Ibadah",
-      locationDetail: "Ruang Sholat Utama — Sayap Kanan Shaf 4",
-      imageUrl: "/images/hero-mosque.jpg",
+      locationDetail: "Ruang Sholat Utama — Sayap Kanan",
+      imageUrl: "/images/dalam%20mesjid-real.jpg",
       authorId: userAzzamId,
       authorName: "Azzam Al-Fatih",
       status: "belum_terselesaikan",
@@ -257,21 +257,21 @@ function createSeedDatabase(): MasjidDatabase {
           authorName: "Muhammad Rayhan",
           authorRole: "user",
           content:
-            "Betul, kemarin saat kajian bakda Maghrib juga sempat terasa agak hangat di sudut kanan.",
+            "Betul, kemarin saat kajian bakda Maghrib juga sempat terasa kurang sejuk di sudut kanan.",
           createdAt: new Date(Date.now() - 12 * 3_600_000).toISOString(),
         },
       ],
     },
     {
       id: "art-3",
-      title: "Penyaluran Zakat Produktif: 45 Usaha Jamaah & Santri Dhuafa",
+      title: "Program Halaqah Tahfidz & Penyaluran ZISWAF Pendidikan Santri",
       summary:
-        "Laporan transparansi penyaluran dana zakat dan infaq terverifikasi untuk beasiswa tahfidz serta modal usaha mikro.",
+        "Laporan kegiatan halaqah Al-Qur'an santri serta penyaluran dana zakat terverifikasi untuk beasiswa tahfidz dan kebutuhan ibadah.",
       content:
-        "Berkat amanah para muzakki dan wali santri IDN, unit ZISWAF Masjid Al-Furqon telah menyalurkan dana zakat produktif kepada 45 penerima manfaat di sekitar lingkungan pondok dan jamaah dhuafa.\n\nSetiap transaksi penyaluran dicatat secara transparan lengkap dengan target program di portal website masjid sehingga jamaah dapat memantau progres pengumpulan secara real-time melalui Dashboard User.",
+        "Berkat amanah para muzakki dan wali santri IDN, unit ZISWAF Masjid Al-Furqon terus mendukung pembinaan halaqah tahfidz Al-Qur'an serta menyalurkan bantuan pendidikan kepada para santri dan jamaah dhuafa di sekitar pondok.\n\nSetiap transaksi penyaluran dicatat secara transparan lengkap dengan target program di portal website masjid sehingga jamaah dapat memantau progres pengumpulan secara langsung melalui Dashboard User.",
       type: "news",
       categoryTag: "Laporan ZISWAF",
-      imageUrl: "/images/idn-mentoring.jpg",
+      imageUrl: "/images/halakoh-real.jpg",
       authorId: userRayhanId,
       authorName: "Muhammad Rayhan",
       createdAt: new Date(Date.now() - 3 * 86_400_000).toISOString(),
@@ -289,20 +289,20 @@ function createSeedDatabase(): MasjidDatabase {
     },
     {
       id: "art-4",
-      title: "Penambahan Rak Sandal & Penunjuk Arah Area Wudhu Santri",
+      title: "Penataan Rak Mushaf Al-Qur'an & Perlengkapan Ibadah Masjid",
       summary:
-        "Usulan penambahan rak alas kaki tambahan dan papan penunjuk arah tempat wudhu putra di selasar utara.",
+        "Usulan perapihan rak mushaf Al-Qur'an wakaf serta penambahan rak khusus minyak wangi sunnah dan perlengkapan sholat.",
       content:
-        "Ketika jamaah Jumat dan wali santri datang berkunjung di akhir pekan, rak sandal di pintu utama sering penuh sehingga alas kaki meluber ke lantai marmer.\n\nKami mengusulkan penambahan dua rak kayu bertingkat di sisi utara selasar serta pemasangan papan arah menuju area wudhu tambahan.",
+        "Ketika jamaah Jumat dan peserta kajian bertambah banyak, rak penyimpanan mushaf Al-Qur'an wakaf dan perlengkapan ibadah di sisi dinding sering penuh.\n\nKami mengusulkan penataan ulang rak mushaf dan penyediaan tempat khusus untuk perlengkapan ibadah agar lebih rapi dan mudah dijangkau jamaah.",
       type: "laporan",
       categoryTag: "Kenyamanan Jamaah",
-      locationDetail: "Selasar Utara & Pintu Masuk Utama",
-      imageUrl: "/images/idn-maktabah.jpg",
+      locationDetail: "Rak Sisi Dinding Ruang Sholat",
+      imageUrl: "/images/rak%20masjid-real.jpg",
       authorId: userRayhanId,
       authorName: "Muhammad Rayhan",
       status: "terselesaikan",
       adminNote:
-        "Alhamdulillah dua unit rak sandal jati baru dan papan penunjuk akrilik sudah terpasang pada Kamis pagi.",
+        "Alhamdulillah rak mushaf Al-Qur'an dan rak perlengkapan ibadah sudah ditata ulang dan dibersihkan oleh tim DKM.",
       createdAt: new Date(Date.now() - 5 * 86_400_000).toISOString(),
       updatedAt: new Date(Date.now() - 2 * 86_400_000).toISOString(),
       comments: [
@@ -311,21 +311,21 @@ function createSeedDatabase(): MasjidDatabase {
           authorName: "Ust. Ahmad Fauzan",
           authorRole: "admin",
           content:
-            "Jazakumullahu khairan atas masukannya. Rak tambahan sudah dipasang tim sarpras dan status ditandai terselesaikan.",
+            "Jazakumullahu khairan atas masukannya. Rak mushaf sudah dirapikan oleh tim sarpras dan status ditandai terselesaikan.",
           createdAt: new Date(Date.now() - 2 * 86_400_000).toISOString(),
         },
       ],
     },
     {
       id: "art-5",
-      title: "Panduan Fikih Keuangan Digital: Akad & Transaksi Modern",
+      title: "Gerakan Wakaf Mushaf Al-Qur'an & Maktabah Santri IDN",
       summary:
-        "Rangkuman kajian mingguan asatidz fikih untuk pegiat teknologi mengenai keabsahan rukun transaksi digital.",
+        "Dokumentasi koleksi mushaf Al-Qur'an wakaf di masjid serta ajakan menjaga adab merawat kitab suci di lingkungan pesantren.",
       content:
-        "Perkembangan layanan finansial syariah digital menuntut para developer muslim memahami kaidah dasar akad jual beli, ijarah, dan wakalah agar produk teknologi yang dibangun bebas dari unsur gharar dan riba.\n\nDalam kajian pekan lalu, dibahas studi kasus pembayaran QRIS ZISWAF, pencatatan dana amanah, serta integrasi transparansi akuntabilitas bagi lembaga masjid.",
+        "Alhamdulillah, puluhan mushaf Al-Qur'an wakaf yang tersusun di lemari maktabah Masjid Al-Furqon rutin dimanfaatkan oleh ratusan santri IDN setiap pagi dan petang untuk halaqah tahfidz.\n\nMelalui kabar ini, DKM mengajak seluruh jamaah untuk terus menjaga kebersihan mushaf serta mendukung program pembaruan sampul mushaf agar awet digunakan jangka panjang.",
       type: "news",
-      categoryTag: "Literasi Syariah",
-      imageUrl: "/images/idn-coding-lab.jpg",
+      categoryTag: "Maktabah & Wakaf",
+      imageUrl: "/images/al%20qur'an-real.jpg",
       authorId: userAzzamId,
       authorName: "Azzam Al-Fatih",
       createdAt: new Date(Date.now() - 4 * 86_400_000).toISOString(),
@@ -334,15 +334,15 @@ function createSeedDatabase(): MasjidDatabase {
     },
     {
       id: "art-6",
-      title: "Lampu Taman Area Wudhu Timur Berkedip Saat Malam Hari",
+      title: "Penerangan Selasar Belakang & Area Serbaguna Saat Malam Hari",
       summary:
-        "Lampu sorot jalur menuju tempat wudhu bagian timur mengalami kedipan (flicker) sejak hujan deras kemarin.",
+        "Beberapa lampu di atap aula terbuka bagian belakang masjid perlu pengecekan tambahan ketika digunakan kajian malam.",
       content:
-        "Mohon bantuan tim teknis DKM untuk mengecek kabel atau driver lampu LED taman di koridor menuju tempat wudhu timur. Saat sholat Maghrib dan Isya, lampu berkedip cukup terang dan dikhawatirkan terjadi korsleting jika hujan kembali turun.",
+        "Mohon bantuan tim teknis DKM untuk mengecek sakelar dan lampu penerangan di bagian atap selasar belakang masjid. Saat malam hari setelah Isya, area belakang cukup redup ketika santri menggunakannya untuk diskusi kelompok dan halaqah.",
       type: "laporan",
       categoryTag: "Kelistrikan & Keamanan",
-      locationDetail: "Koridor Tempat Wudhu Timur",
-      imageUrl: "/images/agenda-kajian.jpg",
+      locationDetail: "Aula Terbuka Belakang Masjid",
+      imageUrl: "/images/belakang%20masjid-real.jpg",
       authorId: userAzzamId,
       authorName: "Azzam Al-Fatih",
       status: "belum_terselesaikan",
@@ -535,6 +535,13 @@ export async function createAgenda(input: {
   createdBy: string;
 }): Promise<AgendaItem> {
   return mutateDb((db) => {
+    const categoryDefaultImage: Record<AgendaCategory, string> = {
+      Kajian: "/images/shaf%20depan%20masjid-real.jpg",
+      "Lab IDN Tech": "/images/belakang%20masjid-real.jpg",
+      Tahfidz: "/images/halakoh-real.jpg",
+      Keluarga: "/images/pemandangan%20masjid-real.jpg",
+      Sosial: "/images/masjid-real.jpg",
+    };
     const item: AgendaItem = {
       id: `agd-${crypto.randomUUID().slice(0, 8)}`,
       title: input.title.trim(),
@@ -546,7 +553,7 @@ export async function createAgenda(input: {
       location: input.location.trim(),
       category: input.category,
       audience: input.audience.trim() || "Terbuka Umum",
-      imageUrl: input.imageUrl || "/images/agenda-kajian.jpg",
+      imageUrl: input.imageUrl || categoryDefaultImage[input.category] || "/images/masjid-real.jpg",
       createdBy: input.createdBy,
       createdAt: new Date().toISOString(),
     };
@@ -578,8 +585,8 @@ export async function createArticle(input: {
     const now = new Date().toISOString();
     const defaultImg =
       input.type === "laporan"
-        ? "/images/hero-mosque.jpg"
-        : "/images/news-ecomasjid.jpg";
+        ? "/images/dalam%20mesjid-real.jpg"
+        : "/images/masjid-real.jpg";
     const article: ArticleItem = {
       id: `art-${crypto.randomUUID().slice(0, 8)}`,
       title: input.title.trim(),
